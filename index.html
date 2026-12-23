@@ -1,0 +1,2691 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>แบบทดสอบวิชาภาษาไทย ม.4 เทอม 2 | เรื่อง พระเวสสันดร</title>
+  <!-- โหลดฟอนต์ไทยมีหัวตามธีม Siam Heritage -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai+Looped:wght@400;500;600;700&family=Noto+Serif+Thai:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-main: #FFFBF0;
+      --bg-card: #FFFFFF;
+      --bg-cream: #FFF6E5;
+      --border-soft: #E8DCC3;
+      --crimson: #B42318;
+      --crimson-dark: #8F1B12;
+      --gold: #C9A227;
+      --gold-light: #E2BF55;
+      --indigo: #173A5E;
+      --indigo-dark: #0F2944;
+      --text-main: #2B2118;
+      --text-sub: #5C4A3A;
+      --green: #16794B;
+      --green-bg: #ECFDF3;
+      --green-border: #86EFAC;
+      --red-bg: #FEF2F2;
+      --red-border: #FCA5A5;
+      --amber: #B45309;
+      --amber-bg: #FFFBEB;
+      --shadow-warm: 0 8px 28px rgba(92, 74, 58, 0.08), 0 2px 6px rgba(92, 74, 58, 0.04);
+      --font-size-base: 17px;
+      --radius-card: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Noto Sans Thai Looped', sans-serif;
+      font-size: var(--font-size-base);
+      line-height: 1.75;
+      color: var(--text-main);
+      background-color: var(--bg-main);
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+      padding-bottom: 92px;
+    }
+
+    /* พื้นหลังลายเส้นไทยบางมาก opacity 0.04 */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.04;
+      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%238C6B1F' stroke-width='1.1'%3E%3Cpath d='M40 4 C46 18, 62 34, 76 40 C62 46, 46 62, 40 76 C34 62, 18 46, 4 40 C18 34, 34 18, 40 4 Z'/%3E%3Ccircle cx='40' cy='40' r='10'/%3E%3Cpath d='M40 16 L44 36 L64 40 L44 44 L40 64 L36 44 L16 40 L36 36 Z'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 80px 80px;
+    }
+
+    h1, h2, h3, h4, .serif {
+      font-family: 'Noto Serif Thai', serif;
+      line-height: 1.45;
+      color: var(--text-main);
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 20px 16px 40px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* การ์ดมาตรฐาน Siam Heritage */
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-top: 3px solid var(--gold);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-warm);
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+
+    .card-cream {
+      background: var(--bg-cream);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-card);
+      padding: 18px 20px;
+    }
+
+    /* ปุ่มต่าง ๆ */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: 'Noto Sans Thai Looped', sans-serif;
+      font-size: 0.96em;
+      font-weight: 600;
+      padding: 12px 20px;
+      min-height: 48px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.2s ease, background-color 0.2s ease, opacity 0.2s ease;
+      text-decoration: none;
+      border: 1.5px solid transparent;
+      user-select: none;
+      line-height: 1.4;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn:disabled {
+      opacity: 0.48;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 100%);
+      color: var(--text-main);
+      border-color: #B68F1B;
+      box-shadow: 0 4px 14px rgba(201, 162, 39, 0.28);
+    }
+
+    .btn-gold:hover:not(:disabled) {
+      filter: brightness(1.03);
+      box-shadow: 0 6px 18px rgba(201, 162, 39, 0.36);
+    }
+
+    .btn-primary {
+      background: var(--crimson);
+      color: #FFFFFF;
+      border-color: var(--gold);
+      box-shadow: 0 4px 12px rgba(180, 35, 24, 0.2);
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--crimson-dark);
+    }
+
+    .btn-secondary {
+      background: var(--indigo);
+      color: #FFFFFF;
+      border-color: var(--indigo);
+    }
+
+    .btn-secondary:hover:not(:disabled) {
+      background: var(--indigo-dark);
+    }
+
+    .btn-outline {
+      background: var(--bg-main);
+      color: var(--text-main);
+      border-color: var(--gold);
+    }
+
+    .btn-outline:hover:not(:disabled) {
+      background: var(--bg-cream);
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      min-height: 40px;
+      font-size: 0.88em;
+      border-radius: 10px;
+    }
+
+    /* ป้ายกำกับ */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.84em;
+      font-weight: 600;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-cream);
+      color: var(--text-sub);
+    }
+
+    .badge-crimson {
+      background: #FDF2F2;
+      color: var(--crimson);
+      border-color: #F4C7C3;
+    }
+
+    .badge-indigo {
+      background: #EEF4FA;
+      color: var(--indigo);
+      border-color: #C7D9EB;
+    }
+
+    .badge-gold {
+      background: #FDF8E6;
+      color: #8A690E;
+      border-color: #E6CE7E;
+    }
+
+    .neg-word {
+      color: var(--crimson);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* ส่วนหัวหน้าแรก */
+    .hero-header {
+      text-align: center;
+      padding: 28px 24px 24px;
+    }
+
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 0.86em;
+      font-weight: 600;
+      color: var(--crimson);
+      background: #FDF2F2;
+      border: 1px solid #F2C9C5;
+      padding: 4px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .hero-title {
+      font-size: clamp(1.55rem, 3.8vw, 2.2rem);
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    .hero-sub {
+      color: var(--text-sub);
+      font-size: 0.96em;
+      max-width: 660px;
+      margin: 0 auto 20px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+      margin: 18px 0 22px;
+    }
+
+    .meta-box {
+      background: var(--bg-cream);
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 12px 14px;
+      text-align: left;
+    }
+
+    .meta-label {
+      font-size: 0.8em;
+      color: var(--text-sub);
+      margin-bottom: 2px;
+    }
+
+    .meta-value {
+      font-weight: 700;
+      color: var(--text-main);
+      font-size: 0.98em;
+    }
+
+    /* กล่องเลือกโหมด */
+    .mode-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin: 16px 0 22px;
+    }
+
+    .mode-card {
+      text-align: left;
+      background: var(--bg-card);
+      border: 2px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 16px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .mode-card:hover {
+      border-color: var(--gold);
+      background: #FFFDF8;
+    }
+
+    .mode-card.active {
+      border-color: var(--crimson);
+      background: #FFF8F6;
+      box-shadow: 0 4px 16px rgba(180, 35, 24, 0.1);
+    }
+
+    .mode-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .mode-desc {
+      font-size: 0.88em;
+      color: var(--text-sub);
+      line-height: 1.6;
+    }
+
+    .home-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 10px;
+    }
+
+    /* แบนเนอร์ทำต่อจากเดิม */
+    .resume-banner {
+      background: #FFF8E7;
+      border: 1.5px solid var(--gold);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* รายการหมวดหมู่ */
+    .cat-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .cat-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--bg-main);
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 0.92em;
+    }
+
+    /* แท็บตารางสรุปทบทวน */
+    .tabs-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0 16px;
+    }
+
+    .tab-btn {
+      font-family: 'Noto Sans Thai Looped', sans-serif;
+      font-size: 0.9em;
+      font-weight: 600;
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-main);
+      color: var(--text-sub);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--indigo);
+      color: #FFFFFF;
+      border-color: var(--indigo);
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      background: var(--bg-card);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 540px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border-soft);
+      vertical-align: top;
+      font-size: 0.94em;
+    }
+
+    th {
+      background: var(--bg-cream);
+      color: var(--text-main);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* หน้าทำข้อสอบ */
+    .quiz-topbar {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-top: 3px solid var(--gold);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-warm);
+      padding: 14px 18px;
+      margin-bottom: 16px;
+    }
+
+    .quiz-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: #F3EAD8;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--crimson) 0%, var(--gold) 100%);
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .font-switcher {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--bg-cream);
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+      padding: 4px;
+    }
+
+    .font-btn {
+      font-family: 'Noto Sans Thai Looped', sans-serif;
+      border: none;
+      background: transparent;
+      color: var(--text-sub);
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+      font-size: 0.84em;
+    }
+
+    .font-btn.active {
+      background: var(--indigo);
+      color: #FFFFFF;
+    }
+
+    .question-text {
+      font-size: 1.12em;
+      font-weight: 600;
+      color: var(--text-main);
+      margin: 14px 0 18px;
+      line-height: 1.75;
+    }
+
+    /* ตัวเลือกคำตอบ */
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .option-btn {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+      min-height: 56px;
+      padding: 12px 16px;
+      text-align: left;
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-soft);
+      border-radius: 14px;
+      cursor: pointer;
+      font-family: 'Noto Sans Thai Looped', sans-serif;
+      font-size: 1em;
+      line-height: 1.65;
+      color: var(--text-main);
+      transition: all 0.18s ease;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      border-color: var(--gold);
+      background: #FFFDF7;
+    }
+
+    .option-btn.selected {
+      border-color: var(--indigo);
+      background: #F0F6FC;
+    }
+
+    .option-btn.correct {
+      border-color: var(--green);
+      background: var(--green-bg);
+      color: #0F5132;
+    }
+
+    .option-btn.wrong {
+      border-color: var(--crimson);
+      background: var(--red-bg);
+      color: #7F1D1D;
+    }
+
+    .option-letter {
+      flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.95em;
+      background: var(--bg-cream);
+      border: 1.5px solid var(--border-soft);
+      color: var(--text-main);
+    }
+
+    .option-btn.selected .option-letter {
+      background: var(--indigo);
+      color: #FFFFFF;
+      border-color: var(--indigo);
+    }
+
+    .option-btn.correct .option-letter {
+      background: var(--green);
+      color: #FFFFFF;
+      border-color: var(--green);
+    }
+
+    .option-btn.wrong .option-letter {
+      background: var(--crimson);
+      color: #FFFFFF;
+      border-color: var(--crimson);
+    }
+
+    .option-mark {
+      margin-left: auto;
+      font-weight: 700;
+      font-size: 1.1em;
+      flex-shrink: 0;
+    }
+
+    /* กล่องเฉลยทันที */
+    .feedback-box {
+      margin-top: 20px;
+      border-radius: 14px;
+      border: 1.5px solid var(--border-soft);
+      background: #FFFDF9;
+      padding: 18px 20px;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .feedback-banner {
+      padding: 12px 16px;
+      border-radius: 12px;
+      font-weight: 700;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .feedback-banner.is-correct {
+      background: var(--green-bg);
+      border: 1px solid var(--green-border);
+      color: #0F5132;
+    }
+
+    .feedback-banner.is-wrong {
+      background: var(--red-bg);
+      border: 1px solid var(--red-border);
+      color: #8F1B12;
+    }
+
+    .feedback-section {
+      margin-bottom: 14px;
+    }
+
+    .feedback-section h4 {
+      font-size: 0.98em;
+      color: var(--indigo);
+      margin-bottom: 6px;
+    }
+
+    .wrong-reasons-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .wrong-reasons-list li {
+      background: var(--bg-main);
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 0.94em;
+    }
+
+    .mnemonic-box {
+      background: var(--bg-cream);
+      border: 1.5px solid var(--gold);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 12px;
+    }
+
+    .mnemonic-box h4 {
+      color: #8A690E;
+      margin-bottom: 6px;
+    }
+
+    .quiz-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    /* หน้าผลลัพธ์ */
+    .score-hero {
+      text-align: center;
+      padding: 24px 18px;
+    }
+
+    .score-circle {
+      width: 136px;
+      height: 136px;
+      border-radius: 50%;
+      margin: 0 auto 14px;
+      background: var(--bg-cream);
+      border: 4px solid var(--gold);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 20px rgba(201, 162, 39, 0.2);
+    }
+
+    .score-big {
+      font-family: 'Noto Serif Thai', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--crimson);
+      line-height: 1.1;
+    }
+
+    .score-pct {
+      font-size: 0.92em;
+      font-weight: 600;
+      color: var(--text-sub);
+    }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .stat-card {
+      background: var(--bg-cream);
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 12px;
+      text-align: center;
+    }
+
+    .stat-num {
+      font-size: 1.25em;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .cat-result-item {
+      margin-bottom: 14px;
+      padding: 14px;
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      background: var(--bg-main);
+    }
+
+    .cat-bar-bg {
+      height: 10px;
+      background: #ECE2CE;
+      border-radius: 999px;
+      overflow: hidden;
+      margin: 8px 0 6px;
+    }
+
+    .cat-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+    }
+
+    .tier-weak { background: var(--crimson); color: #FFF; }
+    .tier-review { background: var(--amber); color: #FFF; }
+    .tier-fair { background: var(--indigo); color: #FFF; }
+    .tier-strong { background: var(--green); color: #FFF; }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(43, 33, 24, 0.55);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-top: 4px solid var(--gold);
+      border-radius: 16px;
+      max-width: 540px;
+      width: 100%;
+      max-height: 85vh;
+      overflow-y: auto;
+      padding: 22px;
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.22);
+    }
+
+    .map-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin: 16px 0;
+    }
+
+    .map-cell {
+      position: relative;
+      height: 46px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border-soft);
+      background: var(--bg-main);
+      font-family: 'Noto Sans Thai Looped', sans-serif;
+      font-weight: 700;
+      cursor: pointer;
+      color: var(--text-main);
+    }
+
+    .map-cell.answered {
+      background: #EEF4FA;
+      border-color: var(--indigo);
+      color: var(--indigo);
+    }
+
+    .map-cell.current {
+      background: var(--crimson);
+      border-color: var(--crimson);
+      color: #FFFFFF;
+    }
+
+    .map-cell.flagged::after {
+      content: "⚑";
+      position: absolute;
+      top: -6px;
+      right: -4px;
+      font-size: 0.78em;
+      background: var(--gold);
+      color: var(--text-main);
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ปุ่มลอยควบคุมเสียงเพลงและเอฟเฟกต์ */
+    .floating-audio {
+      position: fixed;
+      right: 14px;
+      bottom: 14px;
+      z-index: 900;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .audio-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 14px;
+      min-height: 44px;
+      border-radius: 999px;
+      font-family: 'Noto Sans Thai Looped', sans-serif;
+      font-size: 0.85em;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1.5px solid var(--gold);
+      background: rgba(255, 251, 240, 0.96);
+      color: var(--text-main);
+      box-shadow: 0 6px 18px rgba(43, 33, 24, 0.16);
+      backdrop-filter: blur(6px);
+    }
+
+    .audio-pill.on {
+      background: var(--indigo);
+      color: #FFFFFF;
+      border-color: var(--gold);
+    }
+
+    /* Toast แจ้งเตือน */
+    .toast {
+      position: fixed;
+      top: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1200;
+      background: var(--text-main);
+      color: #FFFFFF;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.9em;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+      border: 1px solid var(--gold);
+      animation: fadeIn 0.2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      .card { padding: 18px 16px; }
+      .hero-header { padding: 22px 16px; }
+      .quiz-nav { flex-direction: column; align-items: stretch; }
+      .quiz-nav .btn { width: 100%; }
+      .home-actions .btn { width: 100%; }
+      .floating-audio { right: 10px; bottom: 10px; left: 10px; justify-content: space-between; }
+      .audio-pill { flex: 1; justify-content: center; font-size: 0.82em; padding: 9px 10px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- เพลงประกอบพื้นหลัง -->
+  <audio id="bgMusic" src="https://files.catbox.moe/86y8qa.mp3" loop preload="none"></audio>
+
+  <div class="container">
+    <!-- ==================== หน้าแรก (HOME) ==================== -->
+    <section id="viewHome">
+      <div id="resumeBanner" class="resume-banner hidden">
+        <div>
+          <strong style="color: var(--crimson);">พบแบบทดสอบที่ทำค้างไว้</strong>
+          <div id="resumeInfo" style="font-size: 0.9em; color: var(--text-sub);"></div>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button type="button" class="btn btn-primary btn-sm" id="btnResume">ทำต่อจากเดิม</button>
+          <button type="button" class="btn btn-outline btn-sm" id="btnDiscardSession">เริ่มใหม่</button>
+        </div>
+      </div>
+
+      <div class="card hero-header">
+        <span class="hero-eyebrow">วิชาภาษาไทย • ม.4 เทอม 2</span>
+        <h1 class="hero-title">แบบทดสอบเรื่อง พระเวสสันดร</h1>
+        <p class="hero-sub">อิงเนื้อหาจากเรื่องย่อพระเวสสันดรชาดก ครบทั้ง 4 หมวดหมู่ พร้อมเฉลยละเอียดรายตัวเลือกและวิเคราะห์จุดอ่อนเฉพาะบุคคล</p>
+
+        <div class="meta-grid">
+          <div class="meta-box">
+            <div class="meta-label">จำนวนข้อสอบ</div>
+            <div class="meta-value">20 ข้อ (4 ตัวเลือก)</div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-label">เวลาในการทำ</div>
+            <div class="meta-value">ไม่จำกัดเวลา (จับเวลานับขึ้น)</div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-label">คะแนนดีที่สุด</div>
+            <div class="meta-value" id="bestScoreDisplay">ยังไม่มีประวัติการทำ</div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-label">ทำครั้งล่าสุด</div>
+            <div class="meta-value" id="lastDateDisplay">-</div>
+          </div>
+        </div>
+
+        <div style="text-align:left; margin-top: 8px;">
+          <strong style="font-size: 0.96em;">เลือกโหมดการทำข้อสอบ</strong>
+          <div class="mode-grid">
+            <button type="button" class="mode-card active" data-mode="practice" id="modePractice">
+              <div class="mode-title">
+                <span>โหมดฝึกทำ (แนะนำ)</span>
+                <span class="badge badge-crimson">ค่าเริ่มต้น</span>
+              </div>
+              <div class="mode-desc">กดตอบแล้วล็อกคำตอบและเฉลยทันที พร้อมคำอธิบายเฉพาะตัวเลือก เทคนิค และวิธีจำ</div>
+            </button>
+            <button type="button" class="mode-card" data-mode="exam" id="modeExam">
+              <div class="mode-title">
+                <span>โหมดสอบจริง</span>
+                <span class="badge badge-indigo">เสมือนห้องสอบ</span>
+              </div>
+              <div class="mode-desc">ไม่เฉลยระหว่างทำ สามารถย้อนแก้คำตอบได้ ส่งข้อสอบแล้วจึงดูคะแนนและคำอธิบายทั้งหมด</div>
+            </button>
+          </div>
+        </div>
+
+        <div class="home-actions">
+          <button type="button" class="btn btn-gold" id="btnStartQuiz" style="min-width: 220px;">
+            เริ่มทำข้อสอบ (20 ข้อ)
+          </button>
+          <button type="button" class="btn btn-secondary hidden" id="btnReviewWrongHome">
+            ทบทวนข้อที่เคยทำผิด (<span id="wrongBankCount">0</span> ข้อ)
+          </button>
+          <button type="button" class="btn btn-outline" id="btnDownloadHtml">
+            ดาวน์โหลดไฟล์เว็บนี้ (.html)
+          </button>
+        </div>
+      </div>
+
+      <!-- หมวดหมู่ที่ออกสอบ -->
+      <div class="card">
+        <h2 style="font-size: 1.25em; margin-bottom: 6px;">หมวดหมู่ที่ออกสอบ (4 หมวดหมู่)</h2>
+        <p style="font-size: 0.9em; color: var(--text-sub);">แบ่งสัดส่วนข้อสอบตามความสำคัญของเนื้อหาในเรื่องย่อพระเวสสันดรชาดก</p>
+        <div class="cat-list" id="homeCategoryList"></div>
+      </div>
+
+      <!-- ตารางสรุปทบทวนเนื้อหา -->
+      <div class="card">
+        <h2 style="font-size: 1.25em; margin-bottom: 6px;">ตารางสรุปทบทวนเนื้อหา</h2>
+        <p style="font-size: 0.9em; color: var(--text-sub);">สรุปประเด็นสำคัญจากเรื่องย่อพระเวสสันดรชาดก แยกตามหมวดเพื่อทบทวนก่อนและหลังทำข้อสอบ</p>
+        <div class="tabs-bar" id="summaryTabs"></div>
+        <div class="table-wrap" id="summaryTableWrap"></div>
+      </div>
+    </section>
+
+    <!-- ==================== หน้าทำข้อสอบ (QUIZ) ==================== -->
+    <section id="viewQuiz" class="hidden">
+      <div class="quiz-topbar">
+        <div class="quiz-top-row">
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+            <span class="badge badge-crimson" id="quizModeBadge">โหมดฝึกทำ</span>
+            <strong id="quizProgressText">ข้อที่ 1 / 20</strong>
+          </div>
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+            <span class="badge badge-gold" id="quizTimerDisplay">เวลาที่ใช้: 00:00</span>
+            <button type="button" class="btn btn-outline btn-sm" id="btnBackHomeFromQuiz">กลับหน้าแรก</button>
+          </div>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="quizProgressBar" style="width: 5%;"></div>
+        </div>
+        <div class="toolbar-row">
+          <span class="badge badge-indigo" id="quizCategoryBadge">หมวดหมู่</span>
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+            <div class="font-switcher" aria-label="ปรับขนาดตัวอักษร">
+              <button type="button" class="font-btn" data-size="15">เล็ก</button>
+              <button type="button" class="font-btn active" data-size="17">กลาง</button>
+              <button type="button" class="font-btn" data-size="20">ใหญ่</button>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="btnFlagQuestion">⚑ ปักธง</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="btnOpenMap">แผนผังข้อสอบ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+          <span class="badge" id="quizSubtopicBadge">หัวข้อย่อย</span>
+          <span class="badge" id="quizDifficultyBadge">ระดับความยาก</span>
+        </div>
+
+        <div class="question-text" id="questionText"></div>
+        <div class="options-list" id="optionsList"></div>
+
+        <!-- กล่องเฉลยทันที (เฉพาะโหมดฝึกทำ) -->
+        <div id="practiceFeedback" class="feedback-box hidden"></div>
+
+        <div class="quiz-nav">
+          <button type="button" class="btn btn-outline" id="btnPrevQ">← ข้อก่อนหน้า</button>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; flex:1; justify-content:flex-end;">
+            <button type="button" class="btn btn-primary" id="btnNextQ">ข้อต่อไป →</button>
+            <button type="button" class="btn btn-gold hidden" id="btnSubmitQuiz">ส่งข้อสอบและดูผล</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== หน้าผลลัพธ์ (RESULTS) ==================== -->
+    <section id="viewResults" class="hidden">
+      <div class="card score-hero">
+        <span class="hero-eyebrow" id="resultModeLabel">สรุปผลการทำแบบทดสอบ</span>
+        <div class="score-circle">
+          <div class="score-big" id="resScoreBig">0/20</div>
+          <div class="score-pct" id="resScorePct">0%</div>
+        </div>
+        <h2 id="resLevelTitle" style="font-size: 1.45em; margin-bottom: 4px;">ผลการทำแบบทดสอบ</h2>
+        <p id="resLevelSubtitle" style="color: var(--text-sub); font-size: 0.94em;"></p>
+
+        <div class="stats-row">
+          <div class="stat-card">
+            <div class="meta-label">ตอบถูก</div>
+            <div class="stat-num" style="color: var(--green);" id="resCorrectCount">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="meta-label">ตอบผิด</div>
+            <div class="stat-num" style="color: var(--crimson);" id="resWrongCount">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="meta-label">ไม่ได้ตอบ</div>
+            <div class="stat-num" style="color: var(--text-sub);" id="resUnansweredCount">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="meta-label">เวลาที่ใช้</div>
+            <div class="stat-num" id="resTimeUsed">00:00</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- วิเคราะห์แยกตามหมวดหมู่ -->
+      <div class="card">
+        <h3 style="font-size: 1.22em; margin-bottom: 6px;">วิเคราะห์คะแนนแยกตามหมวดหมู่ (เรียงจากจุดอ่อนที่สุด)</h3>
+        <p style="font-size: 0.9em; color: var(--text-sub); margin-bottom: 14px;">ระบบจัดลำดับหมวดที่ควรทบทวนก่อนขึ้นด้านบน เพื่อวางแผนอ่านหนังสือได้ตรงจุด</p>
+        <div id="categoryBreakdown"></div>
+      </div>
+
+      <!-- แผนทบทวนเฉพาะบุคคล + ช็อตโน้ต -->
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom: 12px;">
+          <h3 style="font-size: 1.22em;">แผนทบทวนเฉพาะบุคคล & ทบทวนด่วน</h3>
+          <button type="button" class="btn btn-outline btn-sm" id="btnCopySummary">คัดลอกสรุปจุดอ่อนและช็อตโน้ต</button>
+        </div>
+        <div id="studyPlanBox" class="card-cream" style="margin-bottom: 16px;"></div>
+        <div id="quickNotesBox"></div>
+      </div>
+
+      <!-- ทบทวนคำตอบรายข้อ -->
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom: 14px;">
+          <h3 style="font-size: 1.22em;">ทบทวนคำตอบรายข้อ</h3>
+          <div style="display:flex; gap:6px; flex-wrap:wrap;" id="reviewFilterBar">
+            <button type="button" class="tab-btn active" data-filter="all">ทั้งหมด</button>
+            <button type="button" class="tab-btn" data-filter="wrong">เฉพาะข้อผิด</button>
+            <button type="button" class="tab-btn" data-filter="flagged">เฉพาะข้อที่ปักธง</button>
+          </div>
+        </div>
+        <div id="reviewList"></div>
+      </div>
+
+      <!-- ปุ่มท้ายหน้าผลลัพธ์ -->
+      <div class="card" style="text-align:center;">
+        <div class="home-actions">
+          <button type="button" class="btn btn-gold" id="btnRetakeAll">ทำใหม่ทั้งหมด (สลับข้อและตัวเลือก)</button>
+          <button type="button" class="btn btn-primary hidden" id="btnRetakeWrong">ทำเฉพาะข้อผิด</button>
+          <button type="button" class="btn btn-secondary hidden" id="btnRetakeWeak">ทำเฉพาะหมวดที่อ่อน</button>
+          <button type="button" class="btn btn-outline" id="btnBackHomeFromResult">กลับหน้าแรก</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Modal แผนผังข้อสอบ -->
+  <div id="mapModal" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 10px;">
+        <h3 style="font-size: 1.18em;">แผนผังข้อสอบ</h3>
+        <button type="button" class="btn btn-outline btn-sm" id="btnCloseMap">ปิด</button>
+      </div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap; font-size:0.84em; color:var(--text-sub); margin-bottom:8px;">
+        <span>■ แดง = ข้อปัจจุบัน</span>
+        <span>■ คราม = ตอบแล้ว</span>
+        <span>■ ขาว = ยังไม่ตอบ</span>
+        <span>⚑ = ปักธง</span>
+      </div>
+      <div class="map-grid" id="mapGrid"></div>
+    </div>
+  </div>
+
+  <!-- Modal ยืนยันการส่งข้อสอบ (โหมดสอบจริง) -->
+  <div id="confirmSubmitModal" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <h3 style="font-size: 1.2em; margin-bottom: 10px;">ยืนยันการส่งข้อสอบ</h3>
+      <p id="confirmSubmitMsg" style="margin-bottom: 18px; color: var(--text-sub);"></p>
+      <div style="display:flex; justify-content:flex-end; gap:10px; flex-wrap:wrap;">
+        <button type="button" class="btn btn-outline btn-sm" id="btnCancelSubmit">กลับไปตรวจทาน</button>
+        <button type="button" class="btn btn-gold btn-sm" id="btnConfirmSubmit">ยืนยันส่งข้อสอบ</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ปุ่มลอยควบคุมเสียงเพลงและเสียงเอฟเฟกต์ -->
+  <div class="floating-audio">
+    <button type="button" class="audio-pill" id="btnToggleSfx" title="เปิดหรือปิดเสียงเอฟเฟกต์ถูกผิด">
+      🔇 เอฟเฟกต์: ปิด
+    </button>
+    <button type="button" class="audio-pill" id="btnToggleMusic" title="เปิดหรือปิดเพลงประกอบ">
+      🔇 เพลง: ปิด
+    </button>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script>
+    // เก็บสำเนา HTML ต้นฉบับที่สะอาดไว้สำหรับปุ่มดาวน์โหลดไฟล์ .html
+    const CLEAN_SOURCE_HTML = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+
+    // ==================== ข้อมูลชุดข้อสอบ 20 ข้อ (สมดุล A=5, B=5, C=5, D=5) ====================
+    const BASE_QUESTIONS = [
+      {
+        id: 1,
+        category: "กำเนิดและเหตุแห่งการเนรเทศ",
+        subtopic: "พร ๑๐ ประการของพระนางผุสดี",
+        difficulty: "ง่าย",
+        question: "ก่อนที่พระนางผุสดีจะจุติจากสวรรค์ลงมาเกิดในโลกมนุษย์ พระอินทร์ได้ประทานพรสำคัญในข้อใดแก่พระนาง",
+        options: [
+          "ขอให้มีรูปโฉมงดงามและมีอายุยืนยาวกว่าสตรีทั้งปวงในชมพูทวีป",
+          "ขอให้ได้อภิเษกกับกษัตริย์ผู้มั่งคั่งและมีช้างคู่บ้านคู่เมืองประจำนคร",
+          "ขอให้มีพระนามผุสดีเหมือนเดิมและมีโอรสที่เกรียงไกรในชมพูทวีป",
+          "ขอให้ได้เกิดในตระกูลพราหมณ์ผู้ทรงศีลและมีบริวารคอยรับใช้ตลอดไป"
+        ],
+        correctIndex: 2,
+        whyCorrect: "ตามเรื่องย่อ พรสำคัญที่พระอินทร์ประทานให้พระนางผุสดีคือให้มีพระนามผุสดีเหมือนเดิม และให้มีโอรสที่เกรียงไกรในชมพูทวีป ซึ่งก็คือพระเวสสันดร",
+        whyWrong: {
+          0: "เรื่องย่อไม่ได้กล่าวถึงพรเรื่องรูปโฉมหรือการมีอายุยืนยาวกว่าสตรีทั้งปวง",
+          1: "ช้างคู่บ้านคู่เมืองเป็นสมบัติของเมืองพระเวสสันดรภายหลัง ไม่ใช่เนื้อหาของพรสำคัญที่ระบุในเรื่องย่อ",
+          3: "พระนางผุสดีไม่ได้ขอพรให้เกิดในตระกูลพราหมณ์ แต่มาเกิดเป็นพระราชมารดาของพระเวสสันดร"
+        },
+        technique: "จับคำสำคัญว่า 'พรสำคัญของพระนางผุสดี' ในย่อหน้าแรกของเรื่องย่อ ซึ่งระบุไว้ชัดเพียง 2 ประการ คือ ชื่อเดิม และ โอรสเกรียงไกร",
+        mnemonic: "ผุสดีขอ 2 เด่น: ชื่อเหมือนเดิม + โอรสเกรียงไกร",
+        shortNote: "พระอินทร์ประทานพร ๑๐ ประการแก่พระนางผุสดี พรสำคัญคือมีพระนามผุสดีเหมือนเดิมและมีโอรสที่เกรียงไกรในชมพูทวีป"
+      },
+      {
+        id: 2,
+        category: "กำเนิดและเหตุแห่งการเนรเทศ",
+        subtopic: "เหตุแห่งการเนรเทศพระเวสสันดร",
+        difficulty: "ปานกลาง",
+        question: "สาเหตุสำคัญที่ทำให้ชาวเมืองโกรธแค้นจนเรียกร้องให้เนรเทศพระเวสสันดรออกจากเมืองคือข้อใด",
+        options: [
+          "พระองค์พระราชทานช้างปัจจัยนาเคนทร์ให้เมืองอื่นจนบ้านเมืองแห้งแล้งข้าวยากหมากแพง",
+          "พระองค์บริจาคแก้วแหวนเงินทองและช้างม้าวัวควายให้คนต่างเมืองจนท้องพระคลังว่างเปล่า",
+          "พระองค์ตัดสินใจสละราชสมบัติเพื่อออกบวชในป่าโดยไม่ยอมรับฟังคำทัดทานของราษฎร",
+          "พระองค์ทรงปล่อยให้ขุนนางและชาวเมืองอื่นเข้ามายึดครองช้างคู่บ้านคู่เมืองไปโดยง่าย"
+        ],
+        correctIndex: 0,
+        whyCorrect: "ช้างปัจจัยนาเคนทร์เป็นช้างคู่บ้านคู่เมืองที่บันดาลให้ฝนตกต้องตามฤดูกาล เมื่อพระเวสสันดรพระราชทานให้เมืองอื่น ชาวเมืองโกรธแค้นที่บ้านเมืองแห้งแล้ง ข้าวยากหมากแพง จึงขอให้เนรเทศ",
+        whyWrong: {
+          1: "การบริจาคแก้วแหวนเงินทองและช้างม้าวัวควายเกิดขึ้น 'ระหว่างออกจากเมือง' ให้แก่ราษฎรของตนเอง ไม่ใช่ต้นเหตุก่อนเนรเทศ",
+          2: "พระองค์ถูกชาวเมืองเรียกร้องให้เนรเทศ ไม่ได้สละราชสมบัติหนีไปบวชเอง",
+          3: "ชาวเมืองอื่นมาทูลขอและพระองค์พระราชทานให้เอง ไม่ได้ถูกขุนนางหรือคนอื่นมายึดครอง"
+        },
+        technique: "แยกเหตุการณ์ 'ก่อนถูกเนรเทศ' (ให้ช้างคู่บ้านคู่เมือง) กับ 'ระหว่างออกจากเมือง' (บริจาคแก้วแหวนเงินทองช้างม้าวัวควาย) อย่าจำสลับลำดับ",
+        mnemonic: "ให้ช้างปัจจัย → ฝนแล้ง → โดนเนรเทศ → ค่อยแจกทรัพย์ตอนออกเมือง",
+        shortNote: "ช้างปัจจัยนาเคนทร์บันดาลฝนได้ เมื่อพระราชทานให้เมืองอื่น บ้านเมืองแห้งแล้ง ชาวเมืองโกรธแค้นจึงขอให้เนรเทศ"
+      },
+      {
+        id: 3,
+        category: "กำเนิดและเหตุแห่งการเนรเทศ",
+        subtopic: "การติดตามของพระนางมัทรีและสองกุมาร",
+        difficulty: "ปานกลาง",
+        question: "เหตุผลที่พระนางมัทรีขอพากัณหาและชาลีติดตามพระเวสสันดรออกไปนอกเมืองสะท้อนแนวคิดใด",
+        options: [
+          "เกรงว่าหากอยู่ในเมืองต่อไปชาวเมืองที่โกรธแค้นอาจทำร้ายพระโอรสและพระธิดาได้",
+          "ต้องการพาสองกุมารออกไปฝึกความอดทนและเรียนรู้การดำเนินชีวิตอย่างเรียบง่ายในป่า",
+          "ไม่ต้องการแยกจากพระราชสวามีเพราะเกรงว่าจะไม่มีผู้ใดคอยดูแลยามประชวรในป่าลึก",
+          "ยึดมั่นในความรักความผูกพันว่าแม้จะลำบากเพียงใดครอบครัวก็ต้องร่วมทุกข์ร่วมสุขกัน"
+        ],
+        correctIndex: 3,
+        whyCorrect: "เนื้อเรื่องระบุตรงตัวว่า พระนางมัทรีขอพากัณหา ชาลีตามไปด้วย เพราะเห็นว่าจะลำบากเพียงใดก็ต้องร่วมทุกข์ร่วมสุขกัน",
+        whyWrong: {
+          0: "เรื่องย่อไม่ได้กล่าวว่าชาวเมืองคิดจะทำร้ายพระนางมัทรีหรือสองกุมาร",
+          1: "จุดประสงค์ของการตามเสด็จไม่ใช่การพาลูกไปฝึกความอดทน แต่คือการไม่ทอดทิ้งกันในยามยาก",
+          2: "เนื้อเรื่องไม่ได้กล่าวถึงเรื่องความกังวลยามประชวร แต่เน้นหลักการร่วมทุกข์ร่วมสุข"
+        },
+        technique: "ข้อสอบแนววิเคราะห์เหตุผลตัวละคร ให้ยึดถ้อยคำที่ผู้เขียนระบุไว้ชัดในเรื่อง ('ลำบากเพียงใดก็ต้องร่วมทุกข์ร่วมสุขกัน') แล้วตัดข้อที่เดาเพิ่มเอง",
+        mnemonic: "มัทรีตามไป = ร่วมทุกข์ร่วมสุข",
+        shortNote: "พระนางมัทรีขอพากัณหา ชาลีติดตามพระเวสสันดร เพราะเห็นว่าจะลำบากเพียงใดก็ต้องร่วมทุกข์ร่วมสุขกัน"
+      },
+      {
+        id: 4,
+        category: "กำเนิดและเหตุแห่งการเนรเทศ",
+        subtopic: "การออกจากเมืองและการดูแลในป่า",
+        difficulty: "ยาก",
+        question: "ข้อใดกล่าวถึงเหตุการณ์ช่วงที่พระเวสสันดรออกจากเมืองจนเข้าสู่ป่าได้<span class=\"neg-word\">ไม่ถูกต้อง</span>ตามเนื้อเรื่อง",
+        options: [
+          "พระเวสสันดรบริจาคแก้วแหวนเงินทองและสัตว์พาหนะให้แก่ราษฎรจนหมดสิ้นระหว่างทาง",
+          "พระบิดาพระมารดาทรงส่งพรานเจตบุตรให้ถือราชสาส์นติดตามไปคุ้มครองพระองค์ในป่า",
+          "ช้างปัจจัยนาเคนทร์เป็นช้างคู่บ้านคู่เมืองที่มีอานุภาพบันดาลให้ฝนตกต้องตามฤดูกาล",
+          "เมื่อพระเวสสันดรเสด็จเข้าไปประทับในป่า มีพรานเจตบุตรอาสาติดตามไปคอยดูแลพระองค์"
+        ],
+        correctIndex: 1,
+        whyCorrect: "พรานเจตบุตร 'อาสา' ตามไปดูแลพระเวสสันดรในป่าด้วยตนเอง ไม่ใช่พระบิดาพระมารดาส่งให้ถือราชสาส์นไป (เรื่องราชสาส์นเป็นอุบายหลอกของชูชกภายหลัง)",
+        whyWrong: {
+          0: "ข้อความนี้ถูกต้องตามเรื่องย่อ ที่ระบุว่าพระเวสสันดรบริจาคทานแก้วแหวนเงินทอง ช้างม้าวัวควายให้ราษฎรจนหมดสิ้น",
+          2: "ข้อความนี้ถูกต้องตามเรื่องย่อ ช้างปัจจัยนาเคนทร์คือช้างคู่บ้านคู่เมืองที่บันดาลฝนฟ้าตกต้องตามฤดูกาลได้",
+          3: "ข้อความนี้ถูกต้องตามเรื่องย่อ พรานเจตบุตรเป็นผู้ที่อาสาตามไปดูแลเมื่อเข้าป่า"
+        },
+        technique: "เมื่อเจอคำว่า 'ไม่ถูกต้อง' ให้ตรวจรายละเอียดคำเชื่อมของแต่ละข้อ และสังเกตจุดหลอกที่เอาคำจากตอนอื่น ('ราชสาส์น') มาปนกัน",
+        mnemonic: "เจตบุตรอาสาเอง ไม่มีราชสาส์น (ราชสาส์นเก๊เป็นมุกชูชก)",
+        shortNote: "ระหว่างออกเมืองพระเวสสันดรบริจาคทานจนหมดสิ้น เมื่อเข้าป่ามีพรานเจตบุตรอาสาตามไปดูแล"
+      },
+      {
+        id: 5,
+        category: "ชูชกและกลอุบายในป่า",
+        subtopic: "ที่มาของการแต่งงานระหว่างชูชกกับนางอมิตดา",
+        difficulty: "ง่าย",
+        question: "เพราะเหตุใดเพื่อนขอทานของชูชกจึงยกลูกสาวชื่อนางอมิตดาให้เป็นภรรยาของชูชก",
+        options: [
+          "เพราะชูชกนำทรัพย์สินเงินทองที่สะสมไว้ทั้งหมดมาเป็นสินสอดสู่ขออย่างสมเกียรติ",
+          "เพราะเพื่อนนำเงินที่ชูชกฝากไว้ไปใช้จนหมดและไม่มีเงินมาคืนเมื่อชูชกมาทวงถาม",
+          "เพราะเพื่อนเกรงใจที่ชูชกเคยช่วยเหลือเลี้ยงดูครอบครัวในช่วงที่ข้าวยากหมากแพง",
+          "เพราะนางอมิตดาเห็นว่าชูชกเป็นคนขยันเก็บหอมรอมริบจึงสมัครใจขอติดตามไปดูแล"
+        ],
+        correctIndex: 1,
+        whyCorrect: "ชูชกนำเงินที่สะสมไว้ไปฝากเพื่อน ผ่านไปเป็นปีเพื่อนนึกว่าไม่มาเอาคืนจึงนำไปใช้เอง พอชูชกมาขอคืนไม่มีให้ เลยยกลูกสาวชื่อนางอมิตดาให้เป็นเมียแทน",
+        whyWrong: {
+          0: "ชูชกไม่ได้นำเงินมาเป็นสินสอด แต่ฝากเงินไว้แล้วเพื่อนเอาไปใช้เอง",
+          2: "เรื่องย่อไม่ได้กล่าวว่าชูชกเคยเลี้ยงดูครอบครัวเพื่อนตอนข้าวยากหมากแพง",
+          3: "นางอมิตดาถูกบิดายกให้ชูชกเพื่อชดใช้เงินที่เอาไปใช้ ไม่ได้สมัครใจขอตามไปเอง"
+        },
+        technique: "จำลำดับเหตุผลของชูชก: ขอทานสะสมเงิน → ฝากเพื่อน → เพื่อนเอาไปใช้ → ไม่มีคืน → ยกลูกสาวแทน",
+        mnemonic: "ฝากเงินเพื่อนใช้หมด → ชดเชยด้วยนางอมิตดา",
+        shortNote: "ชูชกฝากเงินกับเพื่อนขอทาน ผ่านไปเป็นปีเพื่อนนำไปใช้เอง ไม่มีคืนจึงยกนางอมิตดาให้เป็นภรรยาแทน"
+      },
+      {
+        id: 6,
+        category: "ชูชกและกลอุบายในป่า",
+        subtopic: "ชนวนเหตุที่ชูชกต้องออกตามหาสองกุมาร",
+        difficulty: "ปานกลาง",
+        question: "จุดเริ่มต้นที่ทำให้นางอมิตดาไม่ยอมทำงานบ้านและบังคับให้ชูชกไปหาข้าทาสมาช่วยงานคือข้อใด",
+        options: [
+          "นางอมิตดาเหน็ดเหนื่อยจากการทำงานหนักเพียงลำพังเพราะชูชกไม่เคยช่วยแบ่งเบาภาระ",
+          "เพื่อนของชูชกมาทวงบุญคุณและต่อว่านางอมิตดาที่ไม่ยอมปรนนิบัติสามีให้สมฐานะ",
+          "ชาวบ้านพากันดูถูกว่านางอมิตดาต้องแต่งงานกับขอทานชราจึงทำให้นางเกิดความอับอาย",
+          "ภรรยาของเพื่อนชูชกพาลมาตบตีด่าว่านางเพราะสามีของพวกตนนำความขยันของนางไปตำหนิ"
+        ],
+        correctIndex: 3,
+        whyCorrect: "นางอมิตดาขยันขันแข็งเป็นแม่บ้านแม่เรือน จนเพื่อน ๆ ของชูชกไปตำหนิเมียของตน เมียเหล่านั้นจึงพาลมาตบตีด่าว่านางอมิตดา นางจึงไม่อยากทำงานหนักอีกและสั่งชูชกไปหาข้าทาส",
+        whyWrong: {
+          0: "ความเหน็ดเหนื่อยไม่ใช่สาเหตุแรก ต้นเหตุจริงเกิดจากการถูกภรรยาของเพื่อนชูชกพาลหาเรื่องตบตีด่าว่า",
+          1: "ตรงกันข้าม เพื่อนของชูชกชื่นชมนางอมิตดาและนำไปเปรียบเทียบตำหนิภรรยาของตนเอง",
+          2: "เรื่องย่อไม่ได้ระบุว่านางถูกดูถูกเรื่องแต่งงานกับคนแก่ แต่ถูกตบตีเพราะความอิจฉาและโกรธแค้นของเมียเพื่อนชูชก"
+        },
+        technique: "ไล่ห่วงโซ่สาเหตุให้ครบ: อมิตดาขยัน → เพื่อนชูชกด่าเมียตัวเอง → เมียเพื่อนพาลตบตีอมิตดา → อมิตดาสั่งชูชกหาข้าทาส",
+        mnemonic: "ขยันเกินหน้า → เมียเพื่อนโดนดุ → พาลตบตี → บีบชูชกหาทาส",
+        shortNote: "นางอมิตดาขยันจนเพื่อนชูชกตำหนิเมียตน เมียเหล่านั้นจึงพาลมาตบตีด่าว่า นางเลยสั่งชูชกหาข้าทาสไม่งั้นจะไม่อยู่ด้วย"
+      },
+      {
+        id: 7,
+        category: "ชูชกและกลอุบายในป่า",
+        subtopic: "อุบายลวงพรานเจตบุตร",
+        difficulty: "ง่าย",
+        question: "เมื่อชูชกเดินทางไปถึงเขาวงกต ชูชกใช้อุบายใดเพื่อหลอกลวงพรานเจตบุตรให้หลงเชื่อ",
+        options: [
+          "อ้างว่ามีราชสาส์นมาจากในเมืองโดยหลอกว่ากลักใส่พริกใส่งาเป็นกล่องราชสาส์น",
+          "อ้างว่าตนเป็นพระประยูรญาติของพระนางมัทรีที่นำข่าวสำคัญจากพระนครมาแจ้ง",
+          "อ้างว่าพระฤาษีที่อยู่ใกล้อาศรมส่งตนมาเพื่อเชิญพระเวสสันดรกลับไปครองเมือง",
+          "อ้างว่าตนนำอาหารและยารักษาโรคจากพระบิดาพระมารดามามอบให้แก่สองกุมารในป่า"
+        ],
+        correctIndex: 0,
+        whyCorrect: "เมื่อไปถึงเขาวงกต ชูชกหลอกพรานเจตบุตรว่ามีราชสาส์นมาจากในเมือง โดยแกล้งหลอกว่ากลักใส่พริกใส่งาคือกล่องราชสาส์น",
+        whyWrong: {
+          1: "ชูชกไม่ได้อ้างว่าเป็นญาติของพระนางมัทรี แต่อ้างว่าเป็นผู้นำราชสาส์นจากในเมือง",
+          2: "ชูชกพบพรานเจตบุตรก่อน แล้วจึงเดินทางไปพบและหลอกพระฤาษีในลำดับถัดไป",
+          3: "เรื่องย่อไม่ได้กล่าวว่าชูชกอ้างเรื่องนำอาหารหรือยารักษาโรคมาถวายสองกุมาร"
+        },
+        technique: "จับคู่บุคคลกับอุบายให้แม่น: พรานเจตบุตร = กลักพริกงาปลอมเป็นกล่องราชสาส์น / พระฤาษี = อ้างว่ารู้จักคุ้นเคย",
+        mnemonic: "หลอกพราน = กลักพริกงาแปลงเป็นราชสาส์น",
+        shortNote: "ชูชกลวงพรานเจตบุตรว่ามีราชสาส์นจากในเมือง โดยหลอกว่ากลักใส่พริกใส่งาเป็นกล่องราชสาส์น"
+      },
+      {
+        id: 8,
+        category: "ชูชกและกลอุบายในป่า",
+        subtopic: "อุบายลวงพระฤาษี",
+        difficulty: "ปานกลาง",
+        question: "ชูชกใช้วิธีการใดในการหลอกพระฤาษีที่อยู่ใกล้อาศรมเพื่อให้ท่านยอมบอกเส้นทางไปยังพระเวสสันดร",
+        options: [
+          "แสดงกลักใส่พริกใส่งาแล้วอ้างว่าเป็นพระราชโองการที่ต้องรีบนำไปถวายโดยด่วน",
+          "แสร้งร้องไห้คร่ำครวญว่าตนเดินทางมาจากแดนไกลเพื่อขอพึ่งใบบุญบวชเรียนในป่า",
+          "อ้างว่าตนเองมีความรู้จักคุ้นเคยกับพระเวสสันดรเป็นอย่างดีจนพระฤาษีหลงเชื่อ",
+          "อ้างว่าพรานเจตบุตรอนุญาตให้ตนเข้าเฝ้าเพื่อนำข่าวจากชาวเมืองมากราบทูลพระองค์"
+        ],
+        correctIndex: 2,
+        whyCorrect: "เรื่องย่อระบุว่า ชูชกลวงพระฤาษีที่อยู่ใกล้อาศรมของพระเวสสันดรว่าตนรู้จักคุ้นเคยกับพระเวสสันดร พระฤาษีจึงหลงเชื่อและบอกทางให้",
+        whyWrong: {
+          0: "การหลอกด้วยกลักใส่พริกใส่งาเป็นอุบายที่ใช้กับพรานเจตบุตร ไม่ใช่กับพระฤาษี",
+          1: "เรื่องย่อไม่ได้ระบุว่าชูชกแกล้งขอบวชเรียนกับพระฤาษี",
+          3: "ชูชกไม่ได้ใช้ชื่อพรานเจตบุตรมาอ้างกับพระฤาษี แต่อ้างความคุ้นเคยกับพระเวสสันดรโดยตรง"
+        },
+        technique: "ระวังตัวลวงข้อ A ที่สลับอุบายของพรานเจตบุตรมาหลอก ต้องจำแยกกันให้ขาดระหว่างด่านพรานกับด่านฤาษี",
+        mnemonic: "ด่านพรานอ้างราชสาส์น ด่านฤาษีอ้างคนคุ้นเคย",
+        shortNote: "ชูชกลวงพระฤาษีใกล้อาศรมว่าตนรู้จักคุ้นเคยกับพระเวสสันดร ท่านจึงหลงเชื่อและบอกทางให้"
+      },
+      {
+        id: 9,
+        category: "ชูชกและกลอุบายในป่า",
+        subtopic: "กัณฑ์จุลพนและกัณฑ์มหาพน",
+        difficulty: "ยาก",
+        question: "เหตุการณ์ที่ชูชกลวงพรานเจตบุตรและพระฤาษีปรากฏอยู่ในกัณฑ์ใด และให้คติสอนใจในเรื่องใด",
+        options: [
+          "กัณฑ์จุลพนและกัณฑ์มหาพน ให้คติสอนใจเรื่องการระมัดระวังอย่าหลงไว้ใจผู้อื่นง่าย ๆ",
+          "กัณฑ์ชูชกและกัณฑ์จุลพน ให้คติสอนใจเรื่องการคบเพื่อนและการรักษาสัญญาเรื่องทรัพย์",
+          "กัณฑ์มหาพนและกัณฑ์กุมาร ให้คติสอนใจเรื่องความโลภที่นำภัยพิบัติมาสู่ตนเองในภายหลัง",
+          "กัณฑ์จุลพนและกัณฑ์มัทรี ให้คติสอนใจเรื่องการเสียสละประโยชน์ส่วนตนเพื่อส่วนรวม"
+        ],
+        correctIndex: 0,
+        whyCorrect: "เรื่องย่อระบุในวงเล็บไว้อย่างชัดเจนว่า ทั้งสองเหตุการณ์ (ลวงพรานเจตบุตรและลวงพระฤาษี) อยู่ในกัณฑ์จุลพนและมหาพน ซึ่งให้คติเรื่องอย่าไว้ใจคน",
+        whyWrong: {
+          1: "กัณฑ์ที่ระบุสำหรับสองเหตุการณ์นี้คือจุลพนและมหาพน และคติคืออย่าไว้ใจคน ไม่ใช่เรื่องรักษาสัญญาทรัพย์",
+          2: "คติเรื่องความโลภมาจากเหตุการณ์ชูชกกินอาหารจนท้องแตกตาย ไม่ใช่ตอนลวงพรานกับพระฤาษี",
+          3: "เหตุการณ์นี้ไม่ได้อยู่ในกัณฑ์มัทรี และไม่ได้ให้คติเรื่องการเสียสละเพื่อส่วนรวม"
+        },
+        technique: "ข้อสอบที่มี 2 ประเด็น (ชื่อกัณฑ์ + คติสอนใจ) ให้ตรวจทีละครึ่ง ถ้าครึ่งใดผิดให้ตัดตัวเลือกนั้นทิ้งทันที",
+        mnemonic: "จุลพน(พราน) + มหาพน(ฤาษี) = อย่าไว้ใจคน",
+        shortNote: "เหตุการณ์ชูชกลวงพรานเจตบุตรและพระฤาษีอยู่ในกัณฑ์จุลพนและมหาพน ให้คติสอนใจเรื่องอย่าไว้ใจคน"
+      },
+      {
+        id: 10,
+        category: "การบริจาคทานอันยิ่งใหญ่และบทบาทพระอินทร์",
+        subtopic: "เหตุการณ์ช่วงพระราชทานสองกุมาร",
+        difficulty: "ง่าย",
+        question: "ขณะที่พระเวสสันดรพระราชทานสองกุมารให้แก่ชูชก พระนางมัทรีกำลังปฏิบัติภารกิจใดอยู่",
+        options: [
+          "กำลังตักน้ำและจัดเตรียมอาหารสำหรับถวายแด่พระฤาษีที่อยู่ใกล้อาศรม",
+          "กำลังเข้าเฝ้าสนทนากับพรานเจตบุตรเพื่อสอบถามข่าวคราวจากทางพระนคร",
+          "กำลังประทับบำเพ็ญภาวนาอยู่ในอาศรมอีกหลังหนึ่งตามพระบัญชาของพระสวามี",
+          "กำลังออกไปเสาะหาผลหมากรากไม้ในป่าเพื่อนำกลับมาเลี้ยงดูครอบครัวในอาศรม"
+        ],
+        correctIndex: 3,
+        whyCorrect: "ตามเรื่องย่อ ตอนที่พระเวสสันดรพระราชทานสองกุมารให้ชูชก พระนางมัทรีออกไปหาผลหมากรากไม้ในป่า",
+        whyWrong: {
+          0: "พระนางไม่ได้อยู่ใกล้อาศรมเพื่อเตรียมอาหารถวายพระฤาษี แต่ออกไปหาผลไม้ในป่า",
+          1: "พระนางไม่ได้ไปพบพรานเจตบุตรเพื่อสอบถามข่าวคราวจากพระนคร",
+          2: "พระนางไม่ได้ประทับบำเพ็ญภาวนาอยู่ในอาศรม เพราะถ้าอยู่ในอาศรมจะเห็นเหตุการณ์การยกสองกุมาร"
+        },
+        technique: "เชื่อมโยงเหตุการณ์เข้าด้วยกัน: ที่พระอินทร์ต้องส่งสัตว์ร้ายไปขวางทางกลับอาศรม ก็เพราะพระนางมัทรี 'ออกไปหาผลหมากรากไม้ในป่า'",
+        mnemonic: "มัทรีเข้าป่าหาผลไม้ → พระเวสสันดรยกสองกุมาร",
+        shortNote: "ตอนพระเวสสันดรพระราชทานสองกุมารให้ชูชก พระนางมัทรีกำลังออกไปหาผลหมากรากไม้ในป่า"
+      },
+      {
+        id: 11,
+        category: "การบริจาคทานอันยิ่งใหญ่และบทบาทพระอินทร์",
+        subtopic: "พระอินทร์ให้เทพแปลงกายขวางทาง",
+        difficulty: "ปานกลาง",
+        question: "เหตุใดพระอินทร์จึงบัญชาให้เทพทั้งหลายแปลงกายเป็นเสือและราชสีห์มาขวางทางพระนางมัทรีไว้",
+        options: [
+          "เพื่อทดสอบความกล้าหาญและความอดทนของพระนางมัทรีในการใช้ชีวิตกลางป่าใหญ่",
+          "เพื่อปกป้องพระนางมัทรีไม่ให้เผชิญหน้ากับชูชกซึ่งอาจทำอันตรายแก่พระนางได้",
+          "เพราะเกรงว่าหากพระนางกลับมาถึงอาศรมเร็วเกินไปจะขัดขวางการทำทานอันยิ่งใหญ่",
+          "เพื่อถ่วงเวลาให้พระเวสสันดรมีโอกาสเตรียมถ้อยคำปลอบประโลมพระนางก่อนถึงค่ำ"
+        ],
+        correctIndex: 2,
+        whyCorrect: "เรื่องย่อระบุชัดว่า พระอินทร์เกรงว่าพระนางมัทรีจะขัดขวางการทำทานอันยิ่งใหญ่ จึงบัญชาให้เทพทั้งหลายแปลงเป็นเสือ ราชสีห์ มาขวางทางไว้จนกว่านางจะกลับมาถึงก็มืดค่ำ",
+        whyWrong: {
+          0: "ไม่ใช่การทดสอบความกล้าหาญของพระนางมัทรี แต่เป็นการถ่วงเวลาไม่ให้การบริจาคทานติดขัด",
+          1: "จุดประสงค์ไม่ได้เพื่อปกป้องพระนางจากชูชก แต่เพื่อให้การบริจาคสองกุมารสำเร็จลุล่วง",
+          3: "เรื่องย่อไม่ได้กล่าวว่าพระอินทร์ต้องการให้พระเวสสันดรเตรียมคำปลอบประโลม"
+        },
+        technique: "สังเกตบทบาทของพระอินทร์ในเรื่องนี้: ทุกการแทรกแซงของพระอินทร์ในป่าล้วนเพื่อ 'สนับสนุนและคุ้มครองการทำทานบารมี'",
+        mnemonic: "เทพแปลงเป็นเสือ-ราชสีห์ = กันมัทรีขัดขวางทาน",
+        shortNote: "พระอินทร์เกรงพระนางมัทรีขัดขวางการทำทาน จึงให้เทพแปลงเป็นเสือและราชสีห์ขวางทางจนมืดค่ำ"
+      },
+      {
+        id: 12,
+        category: "การบริจาคทานอันยิ่งใหญ่และบทบาทพระอินทร์",
+        subtopic: "กุศโลบายของพระเวสสันดรต่อพระนางมัทรี",
+        difficulty: "ปานกลาง",
+        question: "การที่พระเวสสันดรแสร้งด่าว่าพระนางมัทรีว่ามัวแต่ไปคบชู้สู่ชายเมื่อนางกลับมามืดค่ำมีจุดประสงค์ใด",
+        options: [
+          "เพื่อให้พระนางมัทรีเกิดความละอายใจและไม่กล้าทวงถามถึงชะตากรรมของสองกุมารอีก",
+          "เป็นกุศโลบายให้พระนางเจ็บแค้นใจเสมือนเตรียมใจรับมือกับเรื่องร้ายที่กำลังจะทราบ",
+          "เพื่อลงโทษที่พระนางกลับอาศรมล่าช้ากว่ากำหนดจนทำให้สองกุมารต้องพลัดพรากจากไป",
+          "เพื่อให้พระนางตัดสินใจเดินทางกลับพระนครจะได้ไม่ต้องทนลำบากในป่าต่อไปอีก"
+        ],
+        correctIndex: 1,
+        whyCorrect: "พระเวสสันดรแสร้งด่าว่าเป็นกุศโลบายให้นางเจ็บแค้นใจ เหมือนกับการเตรียมใจว่าจะมีเรื่องร้ายเกิดขึ้น ก่อนจะบอกความจริงเมื่อนางได้สติ",
+        whyWrong: {
+          0: "พระองค์ไม่ได้ต้องการให้พระนางกลัวจนไม่กล้าถาม แต่ต้องการลดแรงกระทบกระเทือนใจเมื่อทราบข่าวเรื่องลูก",
+          2: "พระองค์ไม่ได้โกรธหรือต้องการลงโทษพระนางจริง ๆ เพราะคำว่า 'แสร้งทำเป็นด่าว่า' ชี้ชัดว่าไม่ได้คิดเช่นนั้น",
+          3: "พระองค์ไม่ได้ตั้งใจขับไล่พระนางกลับพระนคร"
+        },
+        technique: "จับคำสำคัญว่า 'แสร้งทำเป็น' และ 'กุศโลบาย' ซึ่งหมายถึงอุบายอันแยบคายที่มีเจตนาดีซ่อนอยู่เบื้องหลัง",
+        mnemonic: "แสร้งด่าคบชู้ = กุศโลบายให้เจ็บแค้นเตรียมใจรับข่าวร้าย",
+        shortNote: "พระเวสสันดรแสร้งด่าว่าพระนางมัทรีเป็นกุศโลบายให้นางเจ็บแค้นใจ เสมือนเตรียมใจว่าจะเกิดเรื่องร้าย"
+      },
+      {
+        id: 13,
+        category: "การบริจาคทานอันยิ่งใหญ่และบทบาทพระอินทร์",
+        subtopic: "ปฏิกิริยาและการทำใจของพระนางมัทรี",
+        difficulty: "ยาก",
+        question: "จากเรื่องย่อ อะไรคือเหตุผลสำคัญที่ทำให้พระนางมัทรีสามารถทำใจยอมรับเรื่องการบริจาคสองกุมารได้ในที่สุด",
+        options: [
+          "เพราะพระนางทราบดีว่าพระบิดาพระมารดาจะทรงส่งทหารไปไถ่ตัวสองกุมารคืนในไม่ช้า",
+          "เพราะพระนางเกรงว่าหากขัดขืนจะทำให้พระเวสสันดรทรงกริ้วและไม่ยอมให้พำนักด้วย",
+          "เพราะพระนางตระหนักว่าการอยู่กับชูชกจะช่วยให้สองกุมารมีชีวิตรอดพ้นจากสัตว์ร้ายในป่า",
+          "เพราะพระนางประจักษ์แจ้งในเจตจำนงอันเป็นกุศลยิ่งใหญ่ในการบริจาคทานของพระสวามี"
+        ],
+        correctIndex: 3,
+        whyCorrect: "เมื่อพระนางมัทรีได้สติและทราบความจริง แม้จะโศกเศร้า แต่ก็ประจักษ์แจ้งในเจตจำนงอันเป็นกุศลยิ่งใหญ่ในการบริจาคทาน จึงทำใจยอมรับ",
+        whyWrong: {
+          0: "ในขณะนั้นพระนางยังไม่ทราบเหตุการณ์ในอนาคตเรื่องการไถ่ตัวสองกุมารที่พระนคร",
+          1: "การยอมรับของพระนางเกิดจากความเข้าใจในกุศลเจตนา ไม่ใช่ความหวาดกลัว",
+          2: "การยกให้ชูชกไม่ได้มีเหตุผลเพื่อหนีสัตว์ร้าย แต่เป็นการบำเพ็ญทานบารมี"
+        },
+        technique: "แยกแยะระหว่าง 'ความรู้สึกเริ่มต้น' (โศกเศร้า ออกตามหาลูกจนสลบ) กับ 'เหตุผลที่ยอมรับได้ในตอนท้าย' (ประจักษ์แจ้งในเจตจำนงอันเป็นกุศล)",
+        mnemonic: "มัทรียอมรับ = เข้าใจเจตจำนงกุศลยิ่งใหญ่ในการบริจาคทาน",
+        shortNote: "แม้พระนางมัทรีจะโศกเศร้า แต่ประจักษ์แจ้งในเจตจำนงอันเป็นกุศลยิ่งใหญ่ในการบริจาคทานจึงทำใจยอมรับ"
+      },
+      {
+        id: 14,
+        category: "การบริจาคทานอันยิ่งใหญ่และบทบาทพระอินทร์",
+        subtopic: "พราหมณ์เฒ่าทูลขอพระนางมัทรี",
+        difficulty: "ปานกลาง",
+        question: "พระอินทร์แปลงกายเป็นพราหมณ์เฒ่ามาทูลขอพระนางมัทรีแล้วฝากคืนไว้กับพระเวสสันดรด้วยเหตุผลใด",
+        options: [
+          "เพื่อป้องกันไม่ให้พระเวสสันดรยกพระนางให้ผู้อื่นหากมีใครมาทูลขอและให้ช่วยปรนนิบัติพระองค์",
+          "เพื่อพิสูจน์ว่าพระเวสสันดรยังมีความห่วงใยและตัดใจสละพระมเหสีคู่ทุกข์คู่ยากได้จริงหรือไม่",
+          "เพื่อนำพระนางมัทรีไปซ่อนไว้ชั่วคราวก่อนจะพาเสด็จกลับไปพบพระโอรสและพระธิดาที่พระนคร",
+          "เพื่อให้พระเวสสันดรตระหนักว่าไม่ควรบริจาคบุคคลในครอบครัวให้แก่คนแปลกหน้าอีกต่อไป"
+        ],
+        correctIndex: 0,
+        whyCorrect: "พระอินทร์เกรงว่าหากมีใครมาขอนางมัทรีพระเวสสันดรก็จะยกให้อีก จึงแปลงเป็นพราหมณ์เฒ่ามาทูลขอแล้วฝากไว้ให้ช่วยปรนนิบัติ เพราะเมื่อยกให้พราหมณ์เฒ่าแล้วก็จะยกให้คนอื่นอีกไม่ได้",
+        whyWrong: {
+          1: "เรื่องย่อไม่ได้ระบุว่าพระอินทร์สงสัยใจพระเวสสันดร แต่ระบุว่า 'เกรงว่าถ้ามีใครมาขอพระเวสสันดรก็จะยกให้อีก'",
+          2: "พระอินทร์ไม่ได้นำพระนางมัทรีไปซ่อนที่อื่น แต่ฝากไว้กับพระเวสสันดรที่อาศรมเลย",
+          3: "ไม่ได้มีเจตนาตำหนิหรือสั่งสอนให้เลิกบริจาคทาน แต่ป้องกันไม่ให้พระนางมัทรีต้องตกไปอยู่กับผู้อื่นจริง ๆ"
+        },
+        technique: "จับหลักเหตุผลแบบ 'จองไว้ก่อนเพื่อปกป้อง': ขอไปเป็นสิทธิ์ของพราหมณ์เฒ่า แล้วฝากไว้ดูแลพระเวสสันดร จะได้ไม่มีใครมาขอซ้ำได้",
+        mnemonic: "พราหมณ์เฒ่าขอแล้วฝากคืน = กันคนอื่นมาขอ + ให้อยู่ปรนนิบัติ",
+        shortNote: "พระอินทร์แปลงเป็นพราหมณ์เฒ่ามาขอพระนางมัทรีแล้วฝากไว้ เพื่อไม่ให้ยกให้ผู้อื่นได้อีกและให้ช่วยปรนนิบัติ"
+      },
+      {
+        id: 15,
+        category: "การบริจาคทานอันยิ่งใหญ่และบทบาทพระอินทร์",
+        subtopic: "บทบาทของพระอินทร์และเทพเจ้า",
+        difficulty: "ปานกลาง",
+        question: "ข้อใด<span class=\"neg-word\">ไม่ใช่</span>เหตุการณ์ที่มีพระอินทร์หรือเทพเจ้าเข้ามาเกี่ยวข้องตามเนื้อเรื่องที่กำหนด",
+        options: [
+          "การดลใจให้ชูชกออกเดินทางตามหาสองกุมารเพื่อนำไปเป็นข้าทาสรับใช้นางอมิตดา",
+          "การบันดาลให้เกิดฝนโบกขรพรรษโปรยปรายลงมาประพรมเมื่อทุกพระองค์มาพร้อมหน้ากัน",
+          "การดลใจให้เพื่อนขอทานนำเงินที่ชูชกฝากไว้ไปใช้จนต้องยกลูกสาวให้แทนหนี้สิน",
+          "การประทานพร ๑๐ ประการแก่พระนางผุสดีก่อนจุติจากสวรรค์ลงมาเกิดในโลกมนุษย์"
+        ],
+        correctIndex: 2,
+        whyCorrect: "เพื่อนขอทานนำเงินชูชกไปใช้เองเพราะผ่านไปเป็นปีแล้วนึกว่าชูชกจะไม่มาเอาคืน เป็นการตัดสินใจของมนุษย์เอง ไม่ได้มีเทพเจ้าดลใจ",
+        whyWrong: {
+          0: "เกิดขึ้นจริงตามเรื่องย่อที่ระบุว่า 'เทพเจ้าจึงดลใจให้ชูชกตามหาตัว ๒ กุมาร'",
+          1: "เกิดขึ้นจริง พระอินทร์เป็นผู้บันดาลให้เกิดฝนโบกขรพรรษ",
+          3: "เกิดขึ้นจริง พระอินทร์เป็นผู้ประทานพร ๑๐ ประการให้พระนางผุสดี"
+        },
+        technique: "โจทย์ถาม 'ไม่ใช่' ให้เช็กลิสต์บทบาทเทพ/พระอินทร์ 5 จุด: พร ๑๐ ประการ, ดลใจชูชกหา ๒ กุมาร, เสือ-ราชสีห์ขวางทาง, พราหมณ์เฒ่าขอนางมัทรี, ฝนโบกขรพรรษ",
+        mnemonic: "เทพช่วย 5 จุด: พร-ดลใจ-ขวางทาง-พราหมณ์เฒ่า-ฝนโบกขรพรรษ (เพื่อนใช้เงิน=ทำเอง)",
+        shortNote: "เพื่อนขอทานใช้เงินชูชกเพราะนึกว่าไม่มาเอาคืนเอง ส่วนเทพเจ้าดลใจชูชกเฉพาะตอนออกตามหา ๒ กุมาร"
+      },
+      {
+        id: 16,
+        category: "จุดจบชูชก การคืนสู่พระนคร และคติสอนใจ",
+        subtopic: "การไถ่ตัวสองกุมารคืน",
+        difficulty: "ง่าย",
+        question: "เมื่อพระบิดาและพระมารดาของพระเวสสันดรทรงทราบข่าวว่ามีคนพาหลานเข้ามา ทรงดำเนินการอย่างไร",
+        options: [
+          "ทรงสั่งให้ทหารจับกุมชูชกไปลงโทษและยึดตัวกัณหากับชาลีกลับคืนสู่วังทันที",
+          "ทรงให้ทหารออกตามหาเพื่อพามาเข้าเฝ้า ขอไถ่ตัวหลานคืน และพระราชทานอาหารแก่ชูชก",
+          "ทรงส่งราชสาส์นไปแจ้งพรานเจตบุตรให้รีบออกติดตามชูชกและนำสองกุมารกลับมาส่ง",
+          "ทรงโปรดเกล้าฯ ให้ชาวเมืองช่วยกันเรี่ยไรทรัพย์สินเพื่อนำไปมอบให้ชูชกแทนตัวหลาน"
+        ],
+        correctIndex: 1,
+        whyCorrect: "ตามเรื่องย่อ พระบิดาพระมารดาให้ทหารออกตามหาเพื่อพามาเข้าเฝ้า แล้วขอไถ่ตัวคืน รวมทั้งพระราชทานอาหารอันโอชะให้ชูชก",
+        whyWrong: {
+          0: "ไม่ได้ทรงสั่งจับกุมลงโทษหรือยึดตัวคืนโดยพลการ แต่ทรงขอไถ่ตัวคืนอย่างถูกต้องและพระราชทานอาหารให้",
+          2: "ไม่ได้ส่งราชสาส์นไปหาพรานเจตบุตร แต่ให้ทหารในพระนครออกตามหามาเข้าเฝ้า",
+          3: "เรื่องย่อไม่ได้กล่าวถึงการให้ชาวเมืองช่วยกันเรี่ยไรทรัพย์สิน"
+        },
+        technique: "จำ 3 ขั้นตอนตอนชูชกเข้าเมือง: ทหารตามหามาเข้าเฝ้า → ขอไถ่ตัวหลานคืน → พระราชทานอาหารโอชะ",
+        mnemonic: "ตามหามาเฝ้า → ไถ่หลาน → เลี้ยงอาหารโอชะ",
+        shortNote: "พระบิดาพระมารดาให้ทหารตามหามาเข้าเฝ้า ขอไถ่ตัวหลานคืน และพระราชทานอาหารอันโอชะให้ชูชก"
+      },
+      {
+        id: 17,
+        category: "จุดจบชูชก การคืนสู่พระนคร และคติสอนใจ",
+        subtopic: "จุดจบของชูชกและคติธรรม",
+        difficulty: "ปานกลาง",
+        question: "ชะตากรรมสุดท้ายของชูชกหลังได้รับพระราชทานอาหารอันโอชะสะท้อนคติสอนใจในเรื่องใด",
+        options: [
+          "โทษของความโลภและการบริโภคเกินกำลังจนเป็นเหตุให้ตนเองต้องท้องแตกตาย",
+          "ผลกรรมจากการหลอกลวงผู้ทรงศีลทำให้ไม่ได้รับความเมตตาจากผู้คนในพระนคร",
+          "ความประมาทในการเดินทางไกลโดยไม่ดูแลสุขภาพจนร่างกายทรุดโทรมถึงแก่ชีวิต",
+          "ผลของการหลงเชื่อคำยุยงของภรรยาจนต้องละทิ้งบ้านเรือนไปเผชิญภัยอันตราย"
+        ],
+        correctIndex: 0,
+        whyCorrect: "เรื่องย่อระบุชัดว่า ชูชกกินอาหารอันโอชะเกินกำลังจนท้องแตกตาย ซึ่งให้คติสอนใจเรื่องความโลภ",
+        whyWrong: {
+          1: "ชูชกได้รับความเมตตาพระราชทานอาหารอันโอชะ ไม่ใช่ไม่ได้รับความเมตตา",
+          2: "สาเหตุการตายไม่ใช่ความเหน็ดเหนื่อยจากการเดินทาง แต่เกิดจากการกินอาหารเกินกำลัง",
+          3: "แม้ภรรยาจะเป็นต้นเหตุให้เดินทาง แต่คติที่ระบุไว้ตรงจุดจบของชูชกโดยตรงคือเรื่องความโลภ"
+        },
+        technique: "ในเรื่องย่อมีวงเล็บระบุคติสอนใจไว้ชัดเจนเพียง 2 จุด คือ (อย่าไว้ใจคน) และ (ความโลภ) ให้จำคู่เหตุการณ์ให้แม่น",
+        mnemonic: "ชูชกกินเกินกำลังท้องแตกตาย = คติเรื่องความโลภ",
+        shortNote: "ชูชกกินอาหารอันโอชะเกินกำลังจนท้องแตกตาย ให้คติสอนใจเรื่องความโลภ"
+      },
+      {
+        id: 18,
+        category: "จุดจบชูชก การคืนสู่พระนคร และคติสอนใจ",
+        subtopic: "เหตุการณ์เมื่อคืนสู่พระนคร",
+        difficulty: "ง่าย",
+        question: "เมื่อครอบครัวของพระเวสสันดรกลับมาพร้อมหน้ากันและทรงกันแสงจนไม่ได้สติ พระอินทร์ทรงช่วยเหลืออย่างไร",
+        options: [
+          "แปลงกายเป็นพราหมณ์เฒ่านำน้ำมนต์ศักดิ์สิทธิ์มาประพรมให้ทุกพระองค์ฟื้นคืนสติ",
+          "บัญชาให้เทพทั้งหลายลงมาขับกล่อมและปลอบประโลมจนทุกพระองค์คลายความโศกเศร้า",
+          "บันดาลให้เกิดฝนโบกขรพรรษโปรยปรายลงมาประพรมให้ฟื้นขึ้นและคลายความโศกเศร้า",
+          "ประทานพรอันประเสริฐให้ทุกพระองค์กลับมามีพละกำลังสมบูรณ์และบ้านเมืองอุดมสมบูรณ์"
+        ],
+        correctIndex: 2,
+        whyCorrect: "เมื่อทุกพระองค์มาพร้อมหน้ากันและทรงกันแสง (ร้องไห้) จนไม่ได้สติ พระอินทร์จึงบันดาลให้เกิดฝนโบกขรพรรษโปรยปรายลงมาประพรมให้ฟื้นขึ้นและคลายความโศกเศร้าในที่สุด",
+        whyWrong: {
+          0: "การแปลงเป็นพราหมณ์เฒ่าเกิดขึ้นก่อนหน้านี้ตอนทูลขอพระนางมัทรี ไม่ใช่ตอนนำน้ำมนต์มาประพรม",
+          1: "เรื่องย่อไม่ได้กล่าวว่าเทพลงมาขับกล่อมปลอบประโลม",
+          3: "การประทานพรเกิดขึ้นตอนต้นเรื่องกับพระนางผุสดี ไม่ใช่ตอนจบเรื่อง"
+        },
+        technique: "จับคำศัพท์เฉพาะของตอนจบเรื่อง: 'กันแสง' (ร้องไห้) จนสลบ → 'ฝนโบกขรพรรษ' ประพรมให้ฟื้น",
+        mnemonic: "พร้อมหน้า → กันแสงสลบ → ฝนโบกขรพรรษปลุกฟื้น",
+        shortNote: "เมื่อกลับมาพร้อมหน้ากันทรงกันแสงจนไม่ได้สติ พระอินทร์บันดาลฝนโบกขรพรรษประพรมให้ฟื้นและคลายโศก"
+      },
+      {
+        id: 19,
+        category: "จุดจบชูชก การคืนสู่พระนคร และคติสอนใจ",
+        subtopic: "ลำดับเหตุการณ์ในเรื่อง",
+        difficulty: "ปานกลาง",
+        question: "ข้อใดเรียงลำดับเหตุการณ์สำคัญในเรื่องย่อพระเวสสันดรชาดกได้ถูกต้องตามลำดับเวลา",
+        options: [
+          "ชูชกลวงพระฤาษี → ชูชกลวงพรานเจตบุตร → เทพแปลงเป็นเสือและราชสีห์ → พราหมณ์เฒ่าขอนางมัทรี",
+          "ชูชกลวงพรานเจตบุตร → ชูชกลวงพระฤาษี → เทพแปลงเป็นเสือและราชสีห์ → พราหมณ์เฒ่าขอนางมัทรี",
+          "ชูชกลวงพรานเจตบุตร → เทพแปลงเป็นเสือและราชสีห์ → ชูชกลวงพระฤาษี → พราหมณ์เฒ่าขอนางมัทรี",
+          "เทพแปลงเป็นเสือและราชสีห์ → ชูชกลวงพรานเจตบุตร → ชูชกลวงพระฤาษี → พราหมณ์เฒ่าขอนางมัทรี"
+        ],
+        correctIndex: 1,
+        whyCorrect: "ชูชกเดินทางเข้าป่าต้องผ่านพรานเจตบุตรก่อน (จุลพน) แล้วจึงพบพระฤาษีใกล้อาศรม (มหาพน) จากนั้นเมื่อขอกุมารเทพจึงแปลงเป็นเสือ-ราชสีห์ขวางนางมัทรี และปิดท้ายด้วยพราหมณ์เฒ่ามาขอนางมัทรี",
+        whyWrong: {
+          0: "สลับลำดับสองเหตุการณ์แรก ชูชกพบและลวงพรานเจตบุตรก่อนจะไปถึงที่อยู่ของพระฤาษีใกล้อาศรม",
+          2: "เทพแปลงเป็นเสือและราชสีห์เกิดตอนพระราชทานสองกุมาร ซึ่งต้องเกิดหลังจากชูชกลวงพระฤาษีจนไปถึงอาศรมแล้ว",
+          3: "เหตุการณ์เทพแปลงกายขวางทางนางมัทรีไม่ได้เกิดก่อนที่ชูชกจะเดินทางเข้าไปหาพระเวสสันดร"
+        },
+        technique: "จำเส้นทางเข้าป่าของชูชกจากนอกเข้าใน: ปากทาง(พราน) → ใกล้อาศรม(ฤาษี) → อาศรม(ขอลูก/ขวางนางมัทรี) → หลังยกกุมาร(พราหมณ์เฒ่าขอนางมัทรี)",
+        mnemonic: "พราน → ฤาษี → เสือราชสีห์ → พราหมณ์เฒ่า",
+        shortNote: "ลำดับเหตุการณ์ในป่า: ชูชกลวงพรานเจตบุตร → ลวงพระฤาษี → ขอกุมารและเทพขวางทางนางมัทรี → พราหมณ์เฒ่าขอนางมัทรี"
+      },
+      {
+        id: 20,
+        category: "จุดจบชูชก การคืนสู่พระนคร และคติสอนใจ",
+        subtopic: "การวิเคราะห์และประยุกต์ใช้คติธรรม",
+        difficulty: "ยาก",
+        question: "หากนักเรียนต้องนำคติสอนใจจากเรื่องย่อพระเวสสันดรชาดกไปปรับใช้ในชีวิตประจำวัน ข้อใดสอดคล้องกับเนื้อเรื่องมากที่สุด",
+        options: [
+          "เมื่อฝากทรัพย์สินไว้กับเพื่อนสนิทควรทำสัญญาเป็นลายลักษณ์อักษรเพื่อป้องกันการยึดครอง",
+          "หากพบเห็นผู้มีอำนาจทำความเดือดร้อนแก่ส่วนรวมควรขับไล่ออกจากชุมชนโดยไม่รับฟังเหตุผล",
+          "เมื่อเผชิญความเข้าใจผิดในครอบครัวควรเก็บความเสียใจไว้เพียงลำพังโดยไม่พูดคุยกันตรง ๆ",
+          "ควรมีสติรอบคอบไม่หลงเชื่อคำกล่าวอ้างของคนแปลกหน้าง่าย ๆ และรู้จักประมาณตนไม่โลภมาก"
+        ],
+        correctIndex: 3,
+        whyCorrect: "สอดคล้องโดยตรงกับคติสอนใจหลักทั้ง 2 ประการที่เน้นไว้ชัดเจนในเรื่องย่อ คือ 'อย่าไว้ใจคน' (จากตอนชูชกลวงพรานและพระฤาษี) และ 'ความโลภ' (จากตอนชูชกกินเกินกำลังจนท้องแตกตาย)",
+        whyWrong: {
+          0: "เป็นการตีความเชิงกฎหมายเรื่องฝากเงิน ซึ่งไม่ใช่คติสอนใจหลักที่เนื้อเรื่องเน้นย้ำ",
+          1: "การไม่รับฟังเหตุผลไม่สอดคล้องกับคติธรรมในเรื่อง",
+          2: "การเก็บความเสียใจไว้คนเดียวไม่พูดคุยกันไม่ใช่แนวทางที่เรื่องย่อต้องการสื่อ เพราะสุดท้ายพระเวสสันดรก็บอกความจริงให้พระนางมัทรีเข้าใจ"
+        },
+        technique: "ข้อสอบประยุกต์ใช้ในชีวิตประจำวัน ให้มองหาตัวเลือกที่ครอบคลุม 'แก่นคติธรรมหลัก' ที่ผู้เขียนระบุไว้ชัดในบทอ่าน (อย่าไว้ใจคน + อย่าโลภมาก)",
+        mnemonic: "จำ 2 คติใหญ่ไปใช้จริง: รอบคอบไม่หลงเชื่อง่าย + รู้จักพอไม่โลภ",
+        shortNote: "คติหลักจากเรื่องย่อพระเวสสันดรชาดกที่นำไปใช้ได้จริงคือ อย่าหลงไว้ใจคนง่าย ๆ และอย่าโลภจนเกินกำลัง"
+      }
+    ];
+
+    // ==================== ข้อมูลตารางสรุปทบทวน 4 แท็บ ====================
+    const SUMMARY_TABS = [
+      {
+        id: "origin",
+        title: "1. ข้อมูลและที่มาของเรื่อง",
+        headers: ["ประเด็นสำคัญ", "รายละเอียดตามเรื่องย่อ"],
+        rows: [
+          ["พระนางผุสดีและพร ๑๐ ประการ", "ก่อนจุติจากสวรรค์ พระอินทร์ประทานพร ๑๐ ประการ พรสำคัญคือให้มีพระนามผุสดีเหมือนเดิมและมีโอรสที่เกรียงไกรในชมพูทวีป"],
+          ["ช้างปัจจัยนาเคนทร์", "ช้างคู่บ้านคู่เมืองของเมืองพระเวสสันดร บันดาลให้ฝนฟ้าตกต้องตามฤดูกาลได้"],
+          ["เหตุแห่งการเนรเทศ", "พระเวสสันดรพระราชทานช้างปัจจัยนาเคนทร์ให้ชาวเมืองอื่น ชาวเมืองโกรธแค้นเพราะบ้านเมืองแห้งแล้ง ข้าวยากหมากแพง จึงขอให้เนรเทศ"],
+          ["การบริจาคทานก่อนจากเมือง", "พระเวสสันดรบริจาคแก้วแหวนเงินทอง ช้างม้าวัวควายให้ราษฎรจนหมดสิ้น"]
+        ]
+      },
+      {
+        id: "characters",
+        title: "2. ตัวละครสำคัญและบทบาท",
+        headers: ["ตัวละคร", "บทบาทสำคัญในเรื่อง"],
+        rows: [
+          ["พระเวสสันดร", "โอรสพระนางผุสดี ผู้มีเจตจำนงอันเป็นกุศลยิ่งใหญ่ในการบริจาคทาน (ช้างคู่บ้านคู่เมือง ทรัพย์สิน และสองกุมาร)"],
+          ["พระนางมัทรี", "พระมเหสีที่ขอพากัณหา ชาลีตามไปร่วมทุกข์ร่วมสุข แม้โศกเศร้าเรื่องลูกแต่เข้าใจเจตจำนงกุศลและทำใจยอมรับ"],
+          ["กัณหา และ ชาลี", "สองกุมารที่ติดตามพระบิดาพระมารดาเข้าป่า ถูกชูชกทูลขอไปและภายหลังพระอัยกาพระอัยกีขอไถ่ตัวคืน"],
+          ["พระอินทร์", "ประทานพร ๑๐ ประการ, สั่งเทพแปลงเป็นเสือและราชสีห์ขวางทางนางมัทรี, แปลงเป็นพราหมณ์เฒ่าขอนางมัทรีแล้วฝากไว้, บันดาลฝนโบกขรพรรษ"],
+          ["พรานเจตบุตร", "อาสาตามไปดูแลพระเวสสันดรในป่า แต่ถูกชูชกลวงด้วยกลักใส่พริกใส่งาที่อ้างว่าเป็นกล่องราชสาส์น"],
+          ["พระฤาษี", "พำนักอยู่ใกล้อาศรมพระเวสสันดร หลงเชื่อคำลวงของชูชกที่อ้างว่ารู้จักคุ้นเคยกับพระเวสสันดรจึงบอกทางให้"],
+          ["ชูชก", "ขอทานชราที่ฝากเงินเพื่อนไว้ ได้นางอมิตดาเป็นภรรยา ออกอุบายตามหาสองกุมาร สุดท้ายกินอาหารพระราชทานเกินกำลังจนท้องแตกตาย"],
+          ["นางอมิตดา", "ลูกสาวเพื่อนขอทาน ขยันขันแข็งจนถูกเมียเพื่อนชูชกพาลตบตีด่าว่า จึงบังคับให้ชูชกไปหาข้าทาสมาทำงานแทน"]
+        ]
+      },
+      {
+        id: "timeline",
+        title: "3. ลำดับเหตุการณ์หลัก",
+        headers: ["ช่วงเหตุการณ์", "ลำดับเรื่องราว"],
+        rows: [
+          ["ช่วงที่ 1 กำเนิดและเนรเทศ", "พระนางผุสดีรับพร ๑๐ ประการ → ประสูติพระเวสสันดร → พระราชทานช้างปัจจัยนาเคนทร์ → ถูกเนรเทศ → บริจาคทรัพย์สินและเข้าป่าโดยมีพรานเจตบุตรดูแล"],
+          ["ช่วงที่ 2 เรื่องราวของชูชก", "ชูชกฝากเงินเพื่อน เพื่อนใช้หมดจึงยกนางอมิตดาให้ → นางอมิตดาขยันจนถูกเมียเพื่อนพาลตบตี → สั่งชูชกหาข้าทาส → เทพเจ้าดลใจให้ตามหา ๒ กุมาร"],
+          ["ช่วงที่ 3 กลอุบายในป่า (กัณฑ์จุลพน–มหาพน)", "ชูชกลวงพรานเจตบุตรด้วยกลักใส่พริกใส่งาอ้างเป็นกล่องราชสาส์น → ลวงพระฤาษีว่ารู้จักคุ้นเคยกับพระเวสสันดรจนได้ทางไปอาศรม"],
+          ["ช่วงที่ 4 ทานอันยิ่งใหญ่และพราหมณ์เฒ่า", "นางมัทรีเข้าป่าหาผลไม้ → พระเวสสันดรพระราชทานสองกุมาร → เทพแปลงเป็นเสือ-ราชสีห์ขวางทาง → พระเวสสันดรใช้กุศโลบายแสร้งด่าว่าแล้วบอกความจริงเมื่อฟื้น → พระอินทร์แปลงเป็นพราหมณ์เฒ่าขอนางมัทรีแล้วฝากคืน"],
+          ["ช่วงที่ 5 คืนสู่พระนคร", "พระบิดาพระมารดาให้ทหารตามหาและไถ่ตัวหลาน → ชูชกกินอาหารโอชะจนท้องแตกตาย → รับพระเวสสันดรกลับเมือง → กันแสงจนไม่ได้สติ → พระอินทร์บันดาลฝนโบกขรพรรษ"]
+        ]
+      },
+      {
+        id: "morals",
+        title: "4. ข้อคิดและคติสอนใจ",
+        headers: ["ข้อคิด / คติธรรม", "เหตุการณ์ที่สะท้อนในเรื่อง"],
+        rows: [
+          ["อย่าไว้ใจคนง่าย ๆ", "จากเหตุการณ์ชูชกลวงพรานเจตบุตรและพระฤาษี ในกัณฑ์จุลพนและกัณฑ์มหาพน"],
+          ["โทษของความโลภ", "จากเหตุการณ์ชูชกกินอาหารอันโอชะเกินกำลังจนท้องแตกตาย"],
+          ["ความรักและความร่วมทุกข์ร่วมสุข", "จากการที่พระนางมัทรีขอพากัณหา ชาลีตามเสด็จออกนอกเมืองไม่ทอดทิ้งกัน"],
+          ["ความเสียสละและจิตใจอันเป็นกุศล", "จากเจตจำนงในการบริจาคทานของพระเวสสันดรและการทำความเข้าใจยอมรับของพระนางมัทรี"],
+          ["การใช้สติและกุศโลบาย", "จากการที่พระเวสสันดรใช้อุบายให้พระนางมัทรีเตรียมใจรับข่าวร้ายเพื่อลดแรงสะเทือนใจ"]
+        ]
+      }
+    ];
+
+    const ENCOURAGE_CORRECT = [
+      "ยอดเยี่ยมมาก! ตอบได้แม่นยำสุด ๆ",
+      "ถูกต้องครับ! จับประเด็นเรื่องย่อได้เป๊ะเลย",
+      "เก่งมาก! ความเข้าใจเนื้อหาแน่นปึ้ก",
+      "ใช่เลย! วิเคราะห์ได้เฉียบคมมาก",
+      "เยี่ยมมากครับ! เก็บคะแนนข้อนี้ไปสวย ๆ",
+      "แม่นยำมาก! ไม่โดนตัวลวงหลอกเลย",
+      "สุดยอด! อ่านโจทย์และวิเคราะห์ได้ละเอียดดีมาก",
+      "ถูกต้องเป๊ะ! รักษาจังหวะนี้ไว้ต่อไปนะ"
+    ];
+
+    const ENCOURAGE_WRONG = [
+      "ไม่เป็นไรนะ! ข้อนี้เป็นจุดที่พลาดกันบ่อย มาดูเหตุผลแล้วจำจุดสำคัญไว้ใช้ตอนสอบจริงกัน",
+      "เกือบถูกแล้ว! ลองอ่านคำอธิบายด้านล่าง จะเห็นจุดต่างที่ชัดเจนเลย",
+      "พลาดข้อนี้ถือว่าได้เก็บประสบการณ์ก่อนลงสนามจริง มาดูเทคนิคจำง่าย ๆ กันนะ",
+      "ไม่เป็นไรครับ! การรู้จุดที่พลาดตอนนี้คือทางลัดสู่คะแนนเต็ม"
+    ];
+
+    const LETTERS = ["A", "B", "C", "D"];
+    const STORAGE_PREFIX = "thai-m4t2-phra-wessandon";
+    const KEYS = {
+      session: `${STORAGE_PREFIX}-session`,
+      history: `${STORAGE_PREFIX}-history`,
+      wrongBank: `${STORAGE_PREFIX}-wrongBank`,
+      settings: `${STORAGE_PREFIX}-settings`
+    };
+
+    // ==================== สถานะแอปพลิเคชัน ====================
+    let state = {
+      view: "home", // home | quiz | results
+      selectedMode: "practice", // practice | exam
+      questions: [],
+      currentIndex: 0,
+      answers: {}, // { qIndex: optionIndex }
+      flags: {}, // { qIndex: true }
+      elapsedSeconds: 0,
+      timerId: null,
+      isAnsweringLocked: false,
+      activeSummaryTab: 0,
+      reviewFilter: "all",
+      lastResultSummaryText: "",
+      weakCategories: [],
+      lastWrongIds: [],
+      settings: {
+        fontSize: 17,
+        musicWanted: true,
+        sfxEnabled: false
+      },
+      musicPlaying: false
+    };
+
+    // ==================== ยูทิลิตี้ localStorage ====================
+    function loadJSON(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function saveJSON(key, value) {
+      try {
+        localStorage.setItem(key, JSON.stringify(value));
+      } catch (e) {
+        // กรณีพื้นที่เต็มหรือโหมดส่วนตัว
+      }
+    }
+
+    function removeKey(key) {
+      try {
+        localStorage.removeItem(key);
+      } catch (e) {}
+    }
+
+    // ==================== เสียงเพลงและเอฟเฟกต์ ====================
+    const bgMusic = document.getElementById("bgMusic");
+    bgMusic.volume = 0.3;
+
+    function updateAudioUI() {
+      const btnMusic = document.getElementById("btnToggleMusic");
+      const btnSfx = document.getElementById("btnToggleSfx");
+      if (state.musicPlaying) {
+        btnMusic.textContent = "🎵 เพลง: เปิด";
+        btnMusic.classList.add("on");
+      } else {
+        btnMusic.textContent = "🔇 เพลง: ปิด";
+        btnMusic.classList.remove("on");
+      }
+      if (state.settings.sfxEnabled) {
+        btnSfx.textContent = "🔔 เอฟเฟกต์: เปิด";
+        btnSfx.classList.add("on");
+      } else {
+        btnSfx.textContent = "🔇 เอฟเฟกต์: ปิด";
+        btnSfx.classList.remove("on");
+      }
+    }
+
+    function startMusicSafely() {
+      if (!state.settings.musicWanted) return;
+      try {
+        bgMusic.volume = 0.3;
+        const p = bgMusic.play();
+        if (p && typeof p.then === "function") {
+          p.then(() => {
+            state.musicPlaying = true;
+            updateAudioUI();
+          }).catch(() => {
+            state.musicPlaying = false;
+            updateAudioUI();
+          });
+        } else {
+          state.musicPlaying = !bgMusic.paused;
+          updateAudioUI();
+        }
+      } catch (e) {
+        state.musicPlaying = false;
+        updateAudioUI();
+      }
+    }
+
+    function stopMusicAndReset() {
+      try {
+        bgMusic.pause();
+        bgMusic.currentTime = 0;
+      } catch (e) {}
+      state.musicPlaying = false;
+      updateAudioUI();
+    }
+
+    function toggleMusic() {
+      if (state.musicPlaying) {
+        try { bgMusic.pause(); } catch (e) {}
+        state.musicPlaying = false;
+        state.settings.musicWanted = false;
+        saveJSON(KEYS.settings, state.settings);
+        updateAudioUI();
+      } else {
+        state.settings.musicWanted = true;
+        saveJSON(KEYS.settings, state.settings);
+        startMusicSafely();
+      }
+    }
+
+    function toggleSfx() {
+      state.settings.sfxEnabled = !state.settings.sfxEnabled;
+      saveJSON(KEYS.settings, state.settings);
+      updateAudioUI();
+      if (state.settings.sfxEnabled) {
+        playSfx("correct");
+      }
+    }
+
+    let audioCtx = null;
+    function playSfx(type) {
+      if (!state.settings.sfxEnabled) return;
+      try {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContext) return;
+        if (!audioCtx) audioCtx = new AudioContext();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        if (type === "correct") {
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(523.25, now);
+          osc.frequency.exponentialRampToValueAtTime(659.25, now + 0.12);
+          gain.gain.setValueAtTime(0.08, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.25);
+          osc.start(now);
+          osc.stop(now + 0.26);
+        } else {
+          osc.type = "triangle";
+          osc.frequency.setValueAtTime(280, now);
+          osc.frequency.exponentialRampToValueAtTime(210, now + 0.16);
+          gain.gain.setValueAtTime(0.07, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.22);
+          osc.start(now);
+          osc.stop(now + 0.24);
+        }
+      } catch (e) {}
+    }
+
+    // ==================== Toast & เวลา ====================
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add("hidden"), 2600);
+    }
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    function startTimer() {
+      stopTimer();
+      updateTimerDisplay();
+      state.timerId = setInterval(() => {
+        state.elapsedSeconds++;
+        updateTimerDisplay();
+        if (state.elapsedSeconds % 5 === 0) saveSession();
+      }, 1000);
+    }
+
+    function stopTimer() {
+      if (state.timerId) {
+        clearInterval(state.timerId);
+        state.timerId = null;
+      }
+    }
+
+    function updateTimerDisplay() {
+      document.getElementById("quizTimerDisplay").textContent = `เวลาที่ใช้: ${formatTime(state.elapsedSeconds)}`;
+    }
+
+    // ==================== ระบบสลับข้อและคุมสมดุล A B C D ====================
+    function shuffleArray(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function generateBalancedTargets(n) {
+      const targets = [];
+      for (let i = 0; i < n; i++) targets.push(i % 4);
+      // สุ่มจนกว่าจะไม่มีค่าซ้ำติดกันเกิน 2 ข้อ
+      for (let attempt = 0; attempt < 60; attempt++) {
+        const cand = shuffleArray(targets);
+        let ok = true;
+        for (let i = 2; i < cand.length; i++) {
+          if (cand[i] === cand[i - 1] && cand[i] === cand[i - 2]) {
+            ok = false;
+            break;
+          }
+        }
+        if (ok) return cand;
+      }
+      return targets;
+    }
+
+    function prepareQuestionSet(sourceQuestions, shouldShuffle) {
+      const cloned = sourceQuestions.map(q => ({
+        ...q,
+        options: q.options.slice(),
+        whyWrong: { ...q.whyWrong }
+      }));
+      if (!shouldShuffle) return cloned;
+
+      const shuffledQs = shuffleArray(cloned);
+      const targets = generateBalancedTargets(shuffledQs.length);
+
+      return shuffledQs.map((q, idx) => {
+        const targetPos = targets[idx];
+        const correctText = q.options[q.correctIndex];
+        const wrongItems = [];
+        for (let i = 0; i < 4; i++) {
+          if (i !== q.correctIndex) {
+            wrongItems.push({
+              text: q.options[i],
+              reason: q.whyWrong[i] || "ตัวเลือกนี้ไม่ตรงกับเนื้อหาในเรื่องย่อพระเวสสันดรชาดก"
+            });
+          }
+        }
+        const shuffledWrongs = shuffleArray(wrongItems);
+        const newOptions = new Array(4);
+        const newWhyWrong = {};
+        let wPtr = 0;
+        for (let i = 0; i < 4; i++) {
+          if (i === targetPos) {
+            newOptions[i] = correctText;
+          } else {
+            newOptions[i] = shuffledWrongs[wPtr].text;
+            newWhyWrong[i] = shuffledWrongs[wPtr].reason;
+            wPtr++;
+          }
+        }
+        return {
+          ...q,
+          options: newOptions,
+          correctIndex: targetPos,
+          whyWrong: newWhyWrong
+        };
+      });
+    }
+
+    // ==================== การจัดการหน้าจอ ====================
+    function switchView(viewName) {
+      state.view = viewName;
+      document.getElementById("viewHome").classList.toggle("hidden", viewName !== "home");
+      document.getElementById("viewQuiz").classList.toggle("hidden", viewName !== "quiz");
+      document.getElementById("viewResults").classList.toggle("hidden", viewName !== "results");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function applyFontSize(size) {
+      state.settings.fontSize = size;
+      document.documentElement.style.setProperty("--font-size-base", `${size}px`);
+      document.querySelectorAll(".font-btn").forEach(btn => {
+        btn.classList.toggle("active", Number(btn.dataset.size) === size);
+      });
+      saveJSON(KEYS.settings, state.settings);
+    }
+
+    // ==================== หน้าแรก (HOME) ====================
+    function renderHome() {
+      // ประวัติคะแนน
+      const history = loadJSON(KEYS.history, null);
+      if (history && typeof history.bestPct === "number") {
+        document.getElementById("bestScoreDisplay").textContent = `${history.bestScore}/${history.bestTotal} (${history.bestPct}%)`;
+        document.getElementById("lastDateDisplay").textContent = history.lastDate || "-";
+      } else {
+        document.getElementById("bestScoreDisplay").textContent = "ยังไม่มีประวัติการทำ";
+        document.getElementById("lastDateDisplay").textContent = "-";
+      }
+
+      // คลังข้อผิด
+      const wrongBank = loadJSON(KEYS.wrongBank, []);
+      const btnWrongHome = document.getElementById("btnReviewWrongHome");
+      if (wrongBank.length > 0) {
+        btnWrongHome.classList.remove("hidden");
+        document.getElementById("wrongBankCount").textContent = wrongBank.length;
+      } else {
+        btnWrongHome.classList.add("hidden");
+      }
+
+      // ตรวจสอบเซสชันที่ทำค้างไว้
+      const savedSession = loadJSON(KEYS.session, null);
+      const banner = document.getElementById("resumeBanner");
+      if (savedSession && Array.isArray(savedSession.questions) && savedSession.questions.length > 0) {
+        const answeredCount = Object.keys(savedSession.answers || {}).length;
+        const modeText = savedSession.selectedMode === "practice" ? "โหมดฝึกทำ" : "โหมดสอบจริง";
+        document.getElementById("resumeInfo").textContent =
+          `${modeText} • ทำไปแล้ว ${answeredCount}/${savedSession.questions.length} ข้อ • เวลาที่ใช้ ${formatTime(savedSession.elapsedSeconds || 0)}`;
+        banner.classList.remove("hidden");
+      } else {
+        banner.classList.add("hidden");
+      }
+
+      // แสดงหมวดหมู่ที่จะออก
+      const catCounts = {};
+      BASE_QUESTIONS.forEach(q => {
+        catCounts[q.category] = (catCounts[q.category] || 0) + 1;
+      });
+      const catListEl = document.getElementById("homeCategoryList");
+      catListEl.innerHTML = Object.entries(catCounts).map(([cat, count]) => `
+        <div class="cat-item">
+          <span>${cat}</span>
+          <span class="badge badge-gold">${count} ข้อ</span>
+        </div>
+      `).join("");
+
+      // แสดงตารางสรุปทบทวน
+      renderSummaryTabs();
+    }
+
+    function renderSummaryTabs() {
+      const tabsBar = document.getElementById("summaryTabs");
+      tabsBar.innerHTML = SUMMARY_TABS.map((t, idx) => `
+        <button type="button" class="tab-btn ${idx === state.activeSummaryTab ? "active" : ""}" data-tab="${idx}">
+          ${t.title}
+        </button>
+      `).join("");
+
+      tabsBar.querySelectorAll(".tab-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.activeSummaryTab = Number(btn.dataset.tab);
+          renderSummaryTabs();
+        });
+      });
+
+      const currentTab = SUMMARY_TABS[state.activeSummaryTab];
+      const wrap = document.getElementById("summaryTableWrap");
+      wrap.innerHTML = `
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 30%;">${currentTab.headers[0]}</th>
+              <th>${currentTab.headers[1]}</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${currentTab.rows.map(r => `
+              <tr>
+                <td><strong>${r[0]}</strong></td>
+                <td>${r[1]}</td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      `;
+    }
+
+    // ==================== เริ่มและควบคุมการทำข้อสอบ ====================
+    function startQuiz(sourceQuestions, shouldShuffle, modeOverride) {
+      if (modeOverride) state.selectedMode = modeOverride;
+      state.questions = prepareQuestionSet(sourceQuestions, shouldShuffle);
+      state.currentIndex = 0;
+      state.answers = {};
+      state.flags = {};
+      state.elapsedSeconds = 0;
+      state.isAnsweringLocked = false;
+      saveSession();
+      switchView("quiz");
+      renderQuestion();
+      startTimer();
+      startMusicSafely();
+    }
+
+    function resumeSavedSession() {
+      const saved = loadJSON(KEYS.session, null);
+      if (!saved || !saved.questions) return;
+      state.selectedMode = saved.selectedMode || "practice";
+      state.questions = saved.questions;
+      state.currentIndex = saved.currentIndex || 0;
+      state.answers = saved.answers || {};
+      state.flags = saved.flags || {};
+      state.elapsedSeconds = saved.elapsedSeconds || 0;
+      state.isAnsweringLocked = false;
+      switchView("quiz");
+      renderQuestion();
+      startTimer();
+      startMusicSafely();
+    }
+
+    function saveSession() {
+      if (state.view !== "quiz") return;
+      saveJSON(KEYS.session, {
+        selectedMode: state.selectedMode,
+        questions: state.questions,
+        currentIndex: state.currentIndex,
+        answers: state.answers,
+        flags: state.flags,
+        elapsedSeconds: state.elapsedSeconds
+      });
+    }
+
+    function renderQuestion() {
+      const q = state.questions[state.currentIndex];
+      const total = state.questions.length;
+      const userAns = state.answers[state.currentIndex];
+      const isPractice = state.selectedMode === "practice";
+      const isAnswered = userAns !== undefined;
+
+      document.getElementById("quizModeBadge").textContent = isPractice ? "โหมดฝึกทำ" : "โหมดสอบจริง";
+      document.getElementById("quizProgressText").textContent = `ข้อที่ ${state.currentIndex + 1} / ${total}`;
+      document.getElementById("quizProgressBar").style.width = `${((state.currentIndex + 1) / total) * 100}%`;
+      document.getElementById("quizCategoryBadge").textContent = `หมวด: ${q.category}`;
+      document.getElementById("quizSubtopicBadge").textContent = q.subtopic;
+      document.getElementById("quizDifficultyBadge").textContent = `ระดับ: ${q.difficulty}`;
+
+      const btnFlag = document.getElementById("btnFlagQuestion");
+      const isFlagged = !!state.flags[state.currentIndex];
+      btnFlag.textContent = isFlagged ? "⚑ ปักธงแล้ว" : "⚑ ปักธง";
+      btnFlag.style.background = isFlagged ? "#FDF8E6" : "";
+
+      document.getElementById("questionText").innerHTML = `${state.currentIndex + 1}. ${q.question}`;
+
+      const optionsList = document.getElementById("optionsList");
+      optionsList.innerHTML = q.options.map((optText, idx) => {
+        let cls = "option-btn";
+        let mark = "";
+        if (isPractice && isAnswered) {
+          if (idx === q.correctIndex) {
+            cls += " correct";
+            mark = "✓";
+          } else if (idx === userAns) {
+            cls += " wrong";
+            mark = "✕";
+          }
+        } else if (!isPractice && idx === userAns) {
+          cls += " selected";
+        }
+        const disabledAttr = (isPractice && isAnswered) ? "disabled" : "";
+        return `
+          <button type="button" class="${cls}" data-opt="${idx}" ${disabledAttr}>
+            <span class="option-letter">${LETTERS[idx]}</span>
+            <span>${optText}</span>
+            <span class="option-mark">${mark}</span>
+          </button>
+        `;
+      }).join("");
+
+      optionsList.querySelectorAll(".option-btn").forEach(btn => {
+        btn.addEventListener("click", () => handleSelectOption(Number(btn.dataset.opt)));
+      });
+
+      // แสดงหรือซ่อนเฉลยทันทีในโหมดฝึกทำ
+      const fbEl = document.getElementById("practiceFeedback");
+      if (isPractice && isAnswered) {
+        renderPracticeFeedback(q, userAns);
+        fbEl.classList.remove("hidden");
+      } else {
+        fbEl.classList.add("hidden");
+        fbEl.innerHTML = "";
+      }
+
+      // ปุ่มนำทาง
+      document.getElementById("btnPrevQ").disabled = state.currentIndex === 0;
+      const isLast = state.currentIndex === total - 1;
+      document.getElementById("btnNextQ").classList.toggle("hidden", isLast);
+      document.getElementById("btnSubmitQuiz").classList.toggle("hidden", !isLast);
+    }
+
+    function handleSelectOption(optIndex) {
+      if (state.isAnsweringLocked) return;
+      const isPractice = state.selectedMode === "practice";
+      if (isPractice && state.answers[state.currentIndex] !== undefined) return;
+
+      state.isAnsweringLocked = true;
+      setTimeout(() => { state.isAnsweringLocked = false; }, 220);
+
+      state.answers[state.currentIndex] = optIndex;
+      saveSession();
+
+      if (isPractice) {
+        const q = state.questions[state.currentIndex];
+        playSfx(optIndex === q.correctIndex ? "correct" : "wrong");
+      }
+      renderQuestion();
+    }
+
+    function renderPracticeFeedback(q, userAns) {
+      const isCorrect = userAns === q.correctIndex;
+      const fbEl = document.getElementById("practiceFeedback");
+      const encText = isCorrect
+        ? ENCOURAGE_CORRECT[(q.id + state.currentIndex) % ENCOURAGE_CORRECT.length]
+        : ENCOURAGE_WRONG[(q.id + state.currentIndex) % ENCOURAGE_WRONG.length];
+
+      const personalMsg = isCorrect
+        ? `คุณเลือกข้อ ${LETTERS[userAns]} ซึ่งเป็นคำตอบที่ถูกต้อง เพราะ${q.whyCorrect}`
+        : `คุณเลือกข้อ ${LETTERS[userAns]} ยังไม่ถูกต้อง เพราะ${q.whyWrong[userAns] || "ข้อมูลไม่ตรงกับเรื่องย่อ"}`;
+
+      const otherWrongsHtml = [0, 1, 2, 3]
+        .filter(i => i !== q.correctIndex)
+        .map(i => `<li><strong>ตัวเลือก ${LETTERS[i]}:</strong> ${q.whyWrong[i]}</li>`)
+        .join("");
+
+      fbEl.innerHTML = `
+        <div class="feedback-banner ${isCorrect ? "is-correct" : "is-wrong"}">
+          <span>${isCorrect ? "✓ ตอบถูก!" : "✕ ยังไม่ถูก"}</span>
+          <span style="font-weight:500;">${encText}</span>
+        </div>
+
+        <div class="feedback-section">
+          <h4>คำอธิบายเฉพาะตัวเลือกที่คุณตอบ</h4>
+          <p>${personalMsg}</p>
+        </div>
+
+        <div class="feedback-section">
+          <h4>ทำไมข้อ ${LETTERS[q.correctIndex]} จึงถูก</h4>
+          <p>${q.whyCorrect}</p>
+        </div>
+
+        <div class="feedback-section">
+          <h4>ทำไมตัวเลือกอื่นจึงไม่ถูก</h4>
+          <ul class="wrong-reasons-list">${otherWrongsHtml}</ul>
+        </div>
+
+        <div class="feedback-section">
+          <h4>เทคนิคการทำข้อสอบ</h4>
+          <p>${q.technique}</p>
+        </div>
+
+        <div class="mnemonic-box">
+          <h4>วิธีจำ & ช็อตโน้ต</h4>
+          <p><strong>วิธีจำ:</strong> ${q.mnemonic}</p>
+          <p style="margin-top:4px;"><strong>ช็อตโน้ต:</strong> ${q.shortNote}</p>
+        </div>
+      `;
+    }
+
+    // ==================== แผนผังข้อสอบและการส่งข้อสอบ ====================
+    function openMapModal() {
+      const grid = document.getElementById("mapGrid");
+      grid.innerHTML = state.questions.map((_, idx) => {
+        const cls = ["map-cell"];
+        if (idx === state.currentIndex) cls.push("current");
+        else if (state.answers[idx] !== undefined) cls.push("answered");
+        if (state.flags[idx]) cls.push("flagged");
+        return `<button type="button" class="${cls.join(" ")}" data-jump="${idx}">${idx + 1}</button>`;
+      }).join("");
+
+      grid.querySelectorAll(".map-cell").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.currentIndex = Number(btn.dataset.jump);
+          saveSession();
+          renderQuestion();
+          document.getElementById("mapModal").classList.add("hidden");
+        });
+      });
+      document.getElementById("mapModal").classList.remove("hidden");
+    }
+
+    function requestSubmitQuiz() {
+      const total = state.questions.length;
+      const unanswered = total - Object.keys(state.answers).length;
+      const flagged = Object.keys(state.flags).filter(k => state.flags[k]).length;
+
+      if (state.selectedMode === "exam" && (unanswered > 0 || flagged > 0)) {
+        const parts = [];
+        if (unanswered > 0) parts.push(`ยังมีข้อที่ไม่ได้ตอบ ${unanswered} ข้อ`);
+        if (flagged > 0) parts.push(`มีข้อที่ปักธงไว้ ${flagged} ข้อ`);
+        document.getElementById("confirmSubmitMsg").textContent =
+          `${parts.join(" และ ")} คุณต้องการส่งข้อสอบเลยหรือไม่?`;
+        document.getElementById("confirmSubmitModal").classList.remove("hidden");
+      } else {
+        finishQuiz();
+      }
+    }
+
+    // ==================== หน้าผลลัพธ์และวิเคราะห์จุดอ่อน ====================
+    function finishQuiz() {
+      stopTimer();
+      removeKey(KEYS.session);
+
+      const total = state.questions.length;
+      let correct = 0;
+      let wrong = 0;
+      let unanswered = 0;
+      const wrongIdsNow = [];
+      const catStats = {};
+
+      state.questions.forEach((q, idx) => {
+        if (!catStats[q.category]) {
+          catStats[q.category] = { category: q.category, total: 0, correct: 0, wrongQuestions: [] };
+        }
+        catStats[q.category].total++;
+        const ans = state.answers[idx];
+        if (ans === undefined) {
+          unanswered++;
+          wrongIdsNow.push(q.id);
+          catStats[q.category].wrongQuestions.push(q);
+        } else if (ans === q.correctIndex) {
+          correct++;
+          catStats[q.category].correct++;
+        } else {
+          wrong++;
+          wrongIdsNow.push(q.id);
+          catStats[q.category].wrongQuestions.push(q);
+        }
+      });
+
+      const pct = Math.round((correct / total) * 100);
+      state.lastWrongIds = wrongIdsNow;
+
+      // อัปเดตประวัติและคลังข้อผิดใน localStorage
+      const nowStr = new Date().toLocaleDateString("th-TH", { year: "numeric", month: "short", day: "numeric" });
+      const prevHist = loadJSON(KEYS.history, { bestPct: -1, bestScore: 0, bestTotal: total, lastDate: nowStr });
+      const newHist = {
+        bestPct: pct >= prevHist.bestPct ? pct : prevHist.bestPct,
+        bestScore: pct >= prevHist.bestPct ? correct : prevHist.bestScore,
+        bestTotal: pct >= prevHist.bestPct ? total : prevHist.bestTotal,
+        lastDate: nowStr,
+        lastScore: correct,
+        lastTotal: total
+      };
+      saveJSON(KEYS.history, newHist);
+
+      // อัปเดตคลังข้อผิด: เพิ่มข้อที่ทำผิด และเอาข้อที่ทำถูกออก
+      const prevBank = new Set(loadJSON(KEYS.wrongBank, []));
+      state.questions.forEach((q, idx) => {
+        if (state.answers[idx] === q.correctIndex) prevBank.delete(q.id);
+        else prevBank.add(q.id);
+      });
+      saveJSON(KEYS.wrongBank, Array.from(prevBank));
+
+      // แสดงคะแนนรวม
+      document.getElementById("resultModeLabel").textContent =
+        state.selectedMode === "practice" ? "สรุปผล • โหมดฝึกทำ" : "สรุปผล • โหมดสอบจริง";
+      document.getElementById("resScoreBig").textContent = `${correct}/${total}`;
+      document.getElementById("resScorePct").textContent = `${pct}%`;
+      document.getElementById("resCorrectCount").textContent = correct;
+      document.getElementById("resWrongCount").textContent = wrong;
+      document.getElementById("resUnansweredCount").textContent = unanswered;
+      document.getElementById("resTimeUsed").textContent = formatTime(state.elapsedSeconds);
+
+      let levelTitle = "ควรทบทวนเพิ่มเติม";
+      let levelSub = "ยังมีหลายจุดที่สับสน ลองอ่านแผนทบทวนด้านล่างแล้วกลับมาทำซ้ำจะเก่งขึ้นมากครับ";
+      if (pct >= 85) {
+        levelTitle = "ยอดเยี่ยมมาก!";
+        levelSub = "คุณแม่นยำเนื้อหาเรื่องพระเวสสันดรพร้อมลงสนามสอบจริงแล้ว";
+      } else if (pct >= 70) {
+        levelTitle = "ดีมาก";
+        levelSub = "พื้นฐานแน่นแล้ว ทบทวนเฉพาะจุดที่พลาดอีกนิดจะทำได้เต็มแน่นอน";
+      } else if (pct >= 50) {
+        levelTitle = "พอใช้";
+        levelSub = "เข้าใจภาพรวมแล้ว แต่ยังมีรายละเอียดและตัวลวงที่ต้องเก็บเพิ่ม";
+      }
+      document.getElementById("resLevelTitle").textContent = levelTitle;
+      document.getElementById("resLevelSubtitle").textContent = levelSub;
+
+      // เรียงหมวดหมู่จากอ่อนที่สุดขึ้นก่อน
+      const sortedCats = Object.values(catStats).map(c => {
+        const cPct = Math.round((c.correct / c.total) * 100);
+        let tier = "แข็งแรง", tierCls = "tier-strong";
+        if (cPct < 50) { tier = "อ่อนมาก"; tierCls = "tier-weak"; }
+        else if (cPct < 70) { tier = "ควรทบทวน"; tierCls = "tier-review"; }
+        else if (cPct < 85) { tier = "พอใช้"; tierCls = "tier-fair"; }
+        return { ...c, pct: cPct, tier, tierCls };
+      }).sort((a, b) => a.pct - b.pct);
+
+      state.weakCategories = sortedCats.filter(c => c.pct < 70).map(c => c.category);
+
+      document.getElementById("categoryBreakdown").innerHTML = sortedCats.map(c => `
+        <div class="cat-result-item">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+            <strong>${c.category}</strong>
+            <span class="badge ${c.tierCls}" style="border:none;">${c.tier} (${c.pct}%)</span>
+          </div>
+          <div class="cat-bar-bg">
+            <div class="cat-bar-fill ${c.tierCls}" style="width: ${c.pct}%;"></div>
+          </div>
+          <div style="font-size:0.86em; color:var(--text-sub);">ตอบถูก ${c.correct} จาก ${c.total} ข้อ</div>
+        </div>
+      `).join("");
+
+      // สร้างแผนทบทวนและช็อตโน้ต
+      const planLines = [];
+      const quickNotes = [];
+      sortedCats.forEach(c => {
+        if (c.pct < 85 || c.wrongQuestions.length > 0) {
+          const topics = [...new Set(c.wrongQuestions.map(q => q.subtopic))].join(", ");
+          planLines.push(`• <strong>${c.category} (${c.tier} ${c.pct}%)</strong>: ควรทบทวนก่อน เพราะยังมีข้อพลาด ${c.wrongQuestions.length} ข้อ — เน้นประเด็น: ${topics || "ทบทวนภาพรวมหมวดนี้"}`);
+          c.wrongQuestions.forEach(q => quickNotes.push(q));
+        }
+      });
+
+      const studyPlanBox = document.getElementById("studyPlanBox");
+      if (planLines.length > 0) {
+        studyPlanBox.innerHTML = `<strong style="display:block; margin-bottom:6px;">ลำดับการทบทวนที่แนะนำ:</strong><div style="display:flex; flex-direction:column; gap:6px;">${planLines.map(l => `<div>${l}</div>`).join("")}</div>`;
+      } else {
+        studyPlanBox.innerHTML = `<strong>ยอดเยี่ยม!</strong> คุณทำได้แข็งแรงทุกหมวดหมู่ แนะนำให้ทบทวนช็อตโน้ตก่อนสอบเพื่อรักษาความแม่นยำครับ`;
+      }
+
+      const quickNotesBox = document.getElementById("quickNotesBox");
+      if (quickNotes.length > 0) {
+        quickNotesBox.innerHTML = `<h4 style="margin-bottom:10px; color:var(--crimson);">ช็อตโน้ต & วิธีจำเฉพาะข้อที่พลาด (${quickNotes.length} ข้อ)</h4>` +
+          quickNotes.map(q => `
+            <div class="mnemonic-box" style="margin-bottom:10px;">
+              <div style="font-size:0.86em; color:var(--text-sub); margin-bottom:4px;">${q.category} • ${q.subtopic}</div>
+              <div><strong>วิธีจำ:</strong> ${q.mnemonic}</div>
+              <div style="margin-top:4px;"><strong>ช็อตโน้ต:</strong> ${q.shortNote}</div>
+            </div>
+          `).join("");
+      } else {
+        quickNotesBox.innerHTML = "";
+      }
+
+      // ข้อความสำหรับปุ่มคัดลอก
+      state.lastResultSummaryText = [
+        `สรุปผลแบบทดสอบวิชาภาษาไทย ม.4 เทอม 2 เรื่อง พระเวสสันดร`,
+        `คะแนน: ${correct}/${total} (${pct}%) | เวลาที่ใช้: ${formatTime(state.elapsedSeconds)}`,
+        `\nคะแนนแยกตามหมวด (เรียงจากจุดอ่อน):`,
+        ...sortedCats.map(c => `- ${c.category}: ${c.correct}/${c.total} (${c.pct}%) [${c.tier}]`),
+        quickNotes.length > 0 ? `\nช็อตโน้ตทบทวนด่วน:` : "",
+        ...quickNotes.map(q => `- [${q.subtopic}] วิธีจำ: ${q.mnemonic} | ${q.shortNote}`)
+      ].filter(Boolean).join("\n");
+
+      // ปุ่มทำเฉพาะข้อผิด / หมวดอ่อน
+      document.getElementById("btnRetakeWrong").classList.toggle("hidden", wrongIdsNow.length === 0);
+      document.getElementById("btnRetakeWeak").classList.toggle("hidden", state.weakCategories.length === 0);
+
+      state.reviewFilter = "all";
+      renderReviewList();
+      switchView("results");
+    }
+
+    function renderReviewList() {
+      document.querySelectorAll("#reviewFilterBar .tab-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.filter === state.reviewFilter);
+      });
+
+      const listEl = document.getElementById("reviewList");
+      const items = state.questions.map((q, idx) => ({ q, idx })).filter(({ q, idx }) => {
+        if (state.reviewFilter === "wrong") return state.answers[idx] !== q.correctIndex;
+        if (state.reviewFilter === "flagged") return !!state.flags[idx];
+        return true;
+      });
+
+      if (items.length === 0) {
+        listEl.innerHTML = `<div class="card-cream" style="text-align:center; color:var(--text-sub);">ไม่มีข้อสอบในตัวกรองนี้</div>`;
+        return;
+      }
+
+      listEl.innerHTML = items.map(({ q, idx }) => {
+        const userAns = state.answers[idx];
+        const isCorrect = userAns === q.correctIndex;
+        const userText = userAns !== undefined ? `${LETTERS[userAns]}. ${q.options[userAns]}` : "ไม่ได้ตอบ";
+        const otherWrongs = [0, 1, 2, 3]
+          .filter(i => i !== q.correctIndex)
+          .map(i => `<li><strong>${LETTERS[i]}:</strong> ${q.whyWrong[i]}</li>`)
+          .join("");
+
+        return `
+          <div class="feedback-box" style="margin-bottom:14px;">
+            <div style="display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
+              <span class="badge ${isCorrect ? "tier-strong" : "tier-weak"}" style="border:none;">
+                ข้อ ${idx + 1} • ${isCorrect ? "ตอบถูก" : "ตอบผิด"}
+              </span>
+              <span class="badge">${q.category}</span>
+            </div>
+            <div style="font-weight:700; margin-bottom:10px;">${q.question}</div>
+            <div style="font-size:0.94em; margin-bottom:6px;">
+              <strong>คำตอบของคุณ:</strong> <span style="color:${isCorrect ? "var(--green)" : "var(--crimson)"};">${userText}</span>
+            </div>
+            <div style="font-size:0.94em; margin-bottom:10px;">
+              <strong>คำตอบที่ถูก:</strong> <span style="color:var(--green);">${LETTERS[q.correctIndex]}. ${q.options[q.correctIndex]}</span>
+            </div>
+            <div style="font-size:0.93em; margin-bottom:8px;"><strong>เหตุผลที่ถูก:</strong> ${q.whyCorrect}</div>
+            <ul class="wrong-reasons-list" style="margin-bottom:8px;">${otherWrongs}</ul>
+            <div style="font-size:0.92em; margin-bottom:6px;"><strong>เทคนิค:</strong> ${q.technique}</div>
+            <div class="mnemonic-box" style="margin-top:8px;">
+              <strong>วิธีจำ:</strong> ${q.mnemonic}
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // ==================== ดาวน์โหลดไฟล์ HTML และคัดลอก ====================
+    function downloadHtmlFile() {
+      try {
+        const blob = new Blob([CLEAN_SOURCE_HTML], { type: "text/html;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "phra-wessandon-m4t2-quiz.html";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        showToast("เริ่มดาวน์โหลดไฟล์ phra-wessandon-m4t2-quiz.html แล้ว");
+      } catch (e) {
+        showToast("ไม่สามารถดาวน์โหลดไฟล์ได้ในเบราว์เซอร์นี้");
+      }
+    }
+
+    function copySummaryToClipboard() {
+      try {
+        const ta = document.createElement("textarea");
+        ta.value = state.lastResultSummaryText;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast("คัดลอกสรุปจุดอ่อนและช็อตโน้ตแล้ว");
+      } catch (e) {
+        showToast("ไม่สามารถคัดลอกข้อความได้");
+      }
+    }
+
+    // ==================== ผูก Event Listeners ====================
+    function bindEvents() {
+      // เลือกโหมดหน้าแรก
+      document.querySelectorAll(".mode-card").forEach(card => {
+        card.addEventListener("click", () => {
+          state.selectedMode = card.dataset.mode;
+          document.querySelectorAll(".mode-card").forEach(c => c.classList.toggle("active", c === card));
+        });
+      });
+
+      document.getElementById("btnStartQuiz").addEventListener("click", () => {
+        startQuiz(BASE_QUESTIONS, false);
+      });
+
+      document.getElementById("btnResume").addEventListener("click", resumeSavedSession);
+      document.getElementById("btnDiscardSession").addEventListener("click", () => {
+        removeKey(KEYS.session);
+        renderHome();
+        showToast("ล้างความคืบหน้าเดิมแล้ว");
+      });
+
+      document.getElementById("btnReviewWrongHome").addEventListener("click", () => {
+        const wrongBank = loadJSON(KEYS.wrongBank, []);
+        const qs = BASE_QUESTIONS.filter(q => wrongBank.includes(q.id));
+        if (qs.length > 0) startQuiz(qs, true, "practice");
+      });
+
+      document.getElementById("btnDownloadHtml").addEventListener("click", downloadHtmlFile);
+
+      // หน้าทำข้อสอบ
+      document.getElementById("btnBackHomeFromQuiz").addEventListener("click", () => {
+        saveSession();
+        stopTimer();
+        stopMusicAndReset();
+        renderHome();
+        switchView("home");
+      });
+
+      document.querySelectorAll(".font-btn").forEach(btn => {
+        btn.addEventListener("click", () => applyFontSize(Number(btn.dataset.size)));
+      });
+
+      document.getElementById("btnFlagQuestion").addEventListener("click", () => {
+        state.flags[state.currentIndex] = !state.flags[state.currentIndex];
+        saveSession();
+        renderQuestion();
+      });
+
+      document.getElementById("btnOpenMap").addEventListener("click", openMapModal);
+      document.getElementById("btnCloseMap").addEventListener("click", () => {
+        document.getElementById("mapModal").classList.add("hidden");
+      });
+
+      document.getElementById("btnPrevQ").addEventListener("click", () => {
+        if (state.currentIndex > 0) {
+          state.currentIndex--;
+          saveSession();
+          renderQuestion();
+        }
+      });
+
+      document.getElementById("btnNextQ").addEventListener("click", () => {
+        if (state.currentIndex < state.questions.length - 1) {
+          state.currentIndex++;
+          saveSession();
+          renderQuestion();
+        }
+      });
+
+      document.getElementById("btnSubmitQuiz").addEventListener("click", requestSubmitQuiz);
+      document.getElementById("btnCancelSubmit").addEventListener("click", () => {
+        document.getElementById("confirmSubmitModal").classList.add("hidden");
+      });
+      document.getElementById("btnConfirmSubmit").addEventListener("click", () => {
+        document.getElementById("confirmSubmitModal").classList.add("hidden");
+        finishQuiz();
+      });
+
+      // หน้าผลลัพธ์
+      document.getElementById("btnCopySummary").addEventListener("click", copySummaryToClipboard);
+      document.querySelectorAll("#reviewFilterBar .tab-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.reviewFilter = btn.dataset.filter;
+          renderReviewList();
+        });
+      });
+
+      document.getElementById("btnRetakeAll").addEventListener("click", () => {
+        startQuiz(BASE_QUESTIONS, true);
+      });
+
+      document.getElementById("btnRetakeWrong").addEventListener("click", () => {
+        const qs = BASE_QUESTIONS.filter(q => state.lastWrongIds.includes(q.id));
+        if (qs.length > 0) startQuiz(qs, true, "practice");
+      });
+
+      document.getElementById("btnRetakeWeak").addEventListener("click", () => {
+        const qs = BASE_QUESTIONS.filter(q => state.weakCategories.includes(q.category));
+        if (qs.length > 0) startQuiz(qs, true, "practice");
+      });
+
+      document.getElementById("btnBackHomeFromResult").addEventListener("click", () => {
+        stopMusicAndReset();
+        renderHome();
+        switchView("home");
+      });
+
+      // ปุ่มเสียงลอย
+      document.getElementById("btnToggleMusic").addEventListener("click", toggleMusic);
+      document.getElementById("btnToggleSfx").addEventListener("click", toggleSfx);
+
+      // คีย์บอร์ด (1-4, A-D, Enter)
+      document.addEventListener("keydown", e => {
+        if (state.view !== "quiz") return;
+        if (!document.getElementById("mapModal").classList.contains("hidden")) return;
+        if (!document.getElementById("confirmSubmitModal").classList.contains("hidden")) return;
+
+        const key = e.key.toUpperCase();
+        const mapKey = { "1": 0, "2": 1, "3": 2, "4": 3, "A": 0, "B": 1, "C": 2, "D": 3 };
+        if (mapKey[key] !== undefined) {
+          handleSelectOption(mapKey[key]);
+        } else if (e.key === "Enter") {
+          e.preventDefault();
+          if (state.currentIndex < state.questions.length - 1) {
+            state.currentIndex++;
+            saveSession();
+            renderQuestion();
+          } else {
+            requestSubmitQuiz();
+          }
+        }
+      });
+    }
+
+    // ==================== เริ่มต้นระบบ ====================
+    window.onload = function () {
+      const savedSettings = loadJSON(KEYS.settings, null);
+      if (savedSettings) {
+        state.settings = { ...state.settings, ...savedSettings };
+      }
+      applyFontSize(state.settings.fontSize || 17);
+      updateAudioUI();
+      bindEvents();
+      renderHome();
+    };
+  </script>
+</body>
+</html>
